@@ -81,8 +81,8 @@ footer a{color:var(--dim)}
 <header class="hero"><div class="wrap">
 <p class="kicker">Free &middot; open source &middot; no API keys</p>
 <h1>Free Solana memecoin tools: bubble maps, rug checks, wallet tracking</h1>
-<p class="lede">Ten small, honest tools for researching Solana and pump.fun tokens. Each one runs with a single command on Node 22, has no dependencies, and reads public data straight from the chain and free APIs.</p>
-<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/blixtrade">All code on GitHub</a></div>
+<p class="lede">27 small, zero-dependency open-source tools, SDKs, alert bots and MCP servers for Solana and pump.fun. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
+<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 27 repos on GitHub</a></div>
 </div></header><main class="wrap">
 <h2 id="tools">The tools</h2><div class="grid">
 <a class="card" href="/solana-bubble-map/"><h3>Solana Bubble Map</h3><p>Who holds a token, and which top holders are secretly the same person.</p><span class="go">Details &rarr;</span></a>
@@ -95,6 +95,25 @@ footer a{color:var(--dim)}
 <a class="card" href="/memecoin-alert-bot/"><h3>Memecoin Alert Bot</h3><p>New launches and graduations, filtered, in Telegram and Discord.</p><span class="go">Details &rarr;</span></a>
 <a class="card" href="/memecoin-paper-trading/"><h3>Memecoin Paper Trading</h3><p>Trade any token with fake SOL at real Jupiter prices.</p><span class="go">Details &rarr;</span></a>
 <a class="card" href="/pump-fun-mcp/"><h3>pump.fun MCP Server</h3><p>Six read-only memecoin research tools for AI assistants.</p><span class="go">Details &rarr;</span></a>
+</div>
+<h2 id="sdks">SDKs, MCP, bots &amp; launchpad CLIs</h2><p>Zero-dependency packages powered by <a href="https://memecoinapi.com">memecoinapi.com</a> — every repo runs tests offline and welcomes pull requests.</p><div class="grid">
+<a class="card" href="https://github.com/blixtrade/memecoin-api"><h3>memecoin-api (JS SDK)</h3><p>88 memecoin &amp; crypto endpoints plus live WebSocket stream, zero deps.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-api-python"><h3>memecoin-api-python</h3><p>Python stdlib-only client for all 88 memecoin &amp; crypto endpoints.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-api"><h3>pumpfun-api</h3><p>Focused JavaScript client for pump.fun curves, snipers, bundles and live stream.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-mcp-server"><h3>memecoin-mcp-server</h3><p>MCP server for Claude, Cursor and Windsurf with full memecoin research tools.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-telegram-bot"><h3>memecoin-telegram-bot</h3><p>Group-chat bot: /price, /safety, /holders, /dev and /new for any Solana coin.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-discord-alerts"><h3>pumpfun-discord-alerts</h3><p>Discord webhook alerts for new pump.fun launches and graduations.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-sniper-alerts"><h3>pumpfun-sniper-alerts</h3><p>Get pinged when a dev with a winning graduation track record launches a new coin.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/smart-money-tracker"><h3>smart-money-tracker</h3><p>Follow smart-money wallets and stream their buys and sells live in your terminal.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-scanner"><h3>memecoin-scanner</h3><p>Watch new pump.fun launches and flag risky authorities, top-10 share and serial devs.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-safety-score"><h3>memecoin-safety-score</h3><p>One 0–99 sellability &amp; rug-risk score with the plain facts behind it.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-bundle-checker"><h3>memecoin-bundle-checker</h3><p>Detect same-block and next-block bundled pump.fun launches and total SOL.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-sniper-checker"><h3>pumpfun-sniper-checker</h3><p>See the first buyers of any pump.fun coin in order with SOL and slots after launch.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-dev-checker"><h3>pumpfun-dev-checker</h3><p>Check the dev behind any pump.fun coin: past graduations and whether they dumped.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-bonding-curve"><h3>pumpfun-bonding-curve</h3><p>Live ASCII bonding curve progress bar, SOL left to graduate and migration status.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-copycat-checker"><h3>memecoin-copycat-checker</h3><p>List every coin using the same ticker or name, oldest first, to spot copycats.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-portfolio-tracker"><h3>memecoin-portfolio-tracker</h3><p>Every pump.fun and launchpad coin a wallet holds, priced live in your terminal.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/pumpfun-new-tokens"><h3>pumpfun-new-tokens</h3><p>Stream every new pump.fun launch as it happens with --watch or as a Node library.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
 </div>
 <h2>Live bubble maps</h2><p>Real holder maps made with the bubble map tool. Open one in your browser, no install.</p><div class="grid">
 <a class="card" href="/solana-bubble-map/bonk/"><h3>BONK bubble map</h3><p>Top holders, pools and linked wallets.</p><span class="go">Open the map &rarr;</span></a>
