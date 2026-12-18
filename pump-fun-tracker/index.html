@@ -87,7 +87,7 @@ footer a{color:var(--dim)}
 </div></header><main class="wrap">
 <h2>What it does</h2><ul class="facts"><li>Streams every new pump.fun token (about 1,000 to 2,000 an hour) with ticker, name, dev buy in SOL, starting market cap, dev wallet and mint.</li><li>Filters: minimum or maximum dev buy, a regex on name or ticker, and an exclude regex for spam.</li><li>Optional graduation alerts when a coin completes its bonding curve and moves to PumpSwap.</li><li><code>--json</code> prints one JSON object per line, so you can pipe it into <code>jq</code>, a database, or your own bot.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/pump-fun-tracker --min-dev-buy 1 --migrations</code></pre>
+<pre><code>npx -y pump-fun-tracker --min-dev-buy 1 --migrations</code></pre>
 <h2>Example output</h2><p class="note">Real output from a live run.</p><pre><code>Time      Ticker      Name                          Dev buy       Mcap  Dev        Mint
 17:36:55  $&lt;3CAKE     🍰 LUCIA’S CAKE              0.10 SOL   28.1 SOL  D5rT…1kt7  Cy7dd9PucwK6KdaLWkRZcoUWQnEkzPLWSyfspzQDpump
 17:36:57  LUNA        Luna                         0.00 SOL   28.0 SOL  GJ7C…MRDP  DTzwPY9SiKD8oZ1RzXDzFYtthr1Pgad7Pt1G6GPGpump

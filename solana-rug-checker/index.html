@@ -87,7 +87,7 @@ footer a{color:var(--dim)}
 </div></header><main class="wrap">
 <h2>What it does</h2><ul class="facts"><li>Mint authority and freeze authority, read straight from the chain.</li><li>Token-2022 traps: transfer taxes, permanent delegates (an authority that can take tokens from any wallet), transfer hooks, non-transferable tokens and frozen-by-default accounts.</li><li>Holder concentration with pools left out, insider-flagged holders, and how much the creator still holds.</li><li>Liquidity of the deepest pool, pool age, and the honeypot pattern (plenty of buys, zero sells).</li><li>Coins still on the pump.fun bonding curve are recognised and not mistaken for zero liquidity.</li><li>Exit code 2 when the score is at or above <code>--fail-on</code>, so you can use it in scripts and bots.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/solana-rug-checker &lt;mint&gt;</code></pre>
+<pre><code>npx -y solana-rug-checker &lt;mint&gt;</code></pre>
 <h2>Example output</h2><p class="note">Real output from a live run.</p><pre><code>DacityCoin (DCTY)  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
 $0.01362  ·  mcap $12.89M  ·  liquidity $448.6K  ·  24h volume $32.60M  ·  age 30d  ·  38,388 holders
 

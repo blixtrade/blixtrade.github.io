@@ -87,7 +87,7 @@ footer a{color:var(--dim)}
 </div></header><main class="wrap">
 <h2>What it does</h2><ul class="facts"><li>Reads each wallet&#x27;s transactions and turns them into buys, sells and token-for-token swaps, with the SOL or stablecoin amount and the USD value.</li><li>Works across every DEX and launchpad (pump.fun, PumpSwap, Raydium, Meteora, Jupiter routes), because it reads balance changes rather than one program&#x27;s instructions.</li><li>Watches for new trades on a timer and can post each one to a Discord webhook.</li><li>Load a list of wallets with labels from a file: one <code>address label</code> per line.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/solana-wallet-tracker &lt;wallet&gt; [&lt;wallet&gt; ...]</code></pre>
+<pre><code>npx -y @blixtrade/solana-wallet-tracker &lt;wallet&gt; [&lt;wallet&gt; ...]</code></pre>
 <h2>Example output</h2><p class="note">Real output from a live run.</p><pre><code>18 Nov, 17:32:22   BAqd…exx3       SELL       7.2K DCTY              1.377 SOL    $100.38  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
 18 Nov, 17:34:26   BAqd…exx3       BUY        5.3K DCTY              1.002 SOL     $73.05  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
 18 Nov, 17:35:05   BAqd…exx3       BUY        2.6K DCTY              0.502 SOL     $36.60  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump

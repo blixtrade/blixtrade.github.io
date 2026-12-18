@@ -87,7 +87,7 @@ footer a{color:var(--dim)}
 </div></header><main class="wrap">
 <h2>What it does</h2><ul class="facts"><li>Three sources: GeckoTerminal trending pools, GeckoTerminal new pools, and DexScreener boosted tokens.</li><li>Filters for liquidity, market cap, 24h and 1h volume, age, 1h price change, unique buyers, DEX, pump.fun-only, and a name or ticker regex.</li><li>Readable amounts and ages: <code>25k</code>, <code>1.5m</code>, <code>30m</code>, <code>6h</code>, <code>2d</code>.</li><li>One row per token (its deepest pool), so the same coin never fills the list.</li><li><code>--watch 30</code> turns it into a live dashboard; <code>--json</code> for scripts.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/solana-memecoin-screener --min-liq 20k --max-mcap 5m --sort chg1h</code></pre>
+<pre><code>npx -y solana-memecoin-screener --min-liq 20k --max-mcap 5m --sort chg1h</code></pre>
 <h2>Example output</h2><p class="note">Real output from a live run.</p><pre><code>Solana memecoin screener  ·  trending  ·  6 of 40 pools match  ·  17:35:54
 
 Ticker        Age         Price       Mcap        Liq    Vol 24h        5m        1h        24h  Buys/Sells 1h  DEX        Mint

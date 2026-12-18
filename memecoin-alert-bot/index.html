@@ -87,7 +87,7 @@ footer a{color:var(--dim)}
 </div></header><main class="wrap">
 <h2>What it does</h2><ul class="facts"><li>Sends launches, graduations or both to a Telegram chat or channel and/or a Discord channel.</li><li>Launch filters: minimum dev buy, name or ticker regex, exclude regex.</li><li>Graduations are checked first: top-10 wallet share, holder count and danger-level RugCheck risks go in the alert, and <code>--max-top10</code> skips concentrated coins.</li><li>A rate cap (<code>--max-per-min</code>) and a send queue keep you inside Telegram and Discord limits; a 429 is retried after the wait the API asks for.</li><li><code>--dry-run</code> prints alerts in the terminal. With no tokens set, it runs as a dry run automatically.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/memecoin-alert-bot --migrations-only --max-top10 30</code></pre>
+<pre><code>npx -y memecoin-alert-bot --migrations-only --max-top10 30</code></pre>
 <p>Give it somewhere to post: a Telegram bot token and chat ID, a Discord webhook, or both, in a <code>.env</code> file:</p>
 <pre><code>TELEGRAM_BOT_TOKEN=
 TELEGRAM_CHAT_ID=

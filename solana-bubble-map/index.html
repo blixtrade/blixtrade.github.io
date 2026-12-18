@@ -93,7 +93,7 @@ footer a{color:var(--dim)}
 </div>
 <h2>What it does</h2><ul class="facts"><li>Loads the top 20 holders of any SPL token and checks each one against the chain, so closed accounts and stale balances are dropped.</li><li>Traces who first funded every holder wallet and links wallets that share a funder or funded each other. Linked wallets are coloured as one group: the classic sign of a dev or a bundle spreading supply over many wallets.</li><li>Labels liquidity pools (Raydium, PumpSwap, Meteora, Orca) and leaves them out of the concentration numbers.</li><li>Writes one self-contained HTML file: draggable bubbles, hover details, click through to Solscan. No server, no tracking, nothing loaded from the internet.</li></ul>
 <h2>Quick start</h2><p>You need <a href="https://nodejs.org">Node.js</a> 22 or newer. Nothing else: no install step, no dependencies, no API keys.</p>
-<pre><code>npx -y github:blixtrade/solana-bubble-map &lt;mint&gt;</code></pre>
+<pre><code>npx -y solana-bubble-map &lt;mint&gt;</code></pre>
 <h2>Example output</h2><p class="note">Real output from a live run.</p><pre><code>DacityCoin (DCTY)  9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump
 Top 10 wallets 12.8%  ·  largest wallet 1.6%  ·  in pools 1.7%  ·  38,541 holders
 

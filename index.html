@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://blixtrade.github.io/og/home.png">
 <meta name="theme-color" content="#0b0b14">
 <link rel="icon" href="/icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Blix Trade", "url": "https://blixtrade.github.io/", "logo": "https://blixtrade.github.io/icon.png", "sameAs": ["https://github.com/blixtrade", "https://blixvip.com"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Blix Trade", "url": "https://blixtrade.github.io/", "logo": "https://blixtrade.github.io/icon.png", "sameAs": ["https://github.com/blixtrade", "https://www.npmjs.com/org/blixtrade", "https://blixvip.com"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://blixtrade.github.io/solana-bubble-map/", "name": "Solana Bubble Map"}, {"@type": "ListItem", "position": 2, "url": "https://blixtrade.github.io/solana-wallet-tracker/", "name": "Solana Wallet Tracker"}, {"@type": "ListItem", "position": 3, "url": "https://blixtrade.github.io/solana-rug-checker/", "name": "Solana Rug Checker"}, {"@type": "ListItem", "position": 4, "url": "https://blixtrade.github.io/pump-fun-tracker/", "name": "pump.fun Tracker"}, {"@type": "ListItem", "position": 5, "url": "https://blixtrade.github.io/solana-whale-tracker/", "name": "Solana Whale Tracker"}, {"@type": "ListItem", "position": 6, "url": "https://blixtrade.github.io/solana-memecoin-screener/", "name": "Solana Memecoin Screener"}, {"@type": "ListItem", "position": 7, "url": "https://blixtrade.github.io/solana-pnl-tracker/", "name": "Solana PnL Tracker"}, {"@type": "ListItem", "position": 8, "url": "https://blixtrade.github.io/memecoin-alert-bot/", "name": "Memecoin Alert Bot"}, {"@type": "ListItem", "position": 9, "url": "https://blixtrade.github.io/memecoin-paper-trading/", "name": "Memecoin Paper Trading"}, {"@type": "ListItem", "position": 10, "url": "https://blixtrade.github.io/pump-fun-mcp/", "name": "pump.fun MCP Server"}]}</script>
 <style>
 :root{--bg:#0b0b14;--panel:#12121e;--line:#24243a;--text:#ececf4;--dim:#a2a2ba;--accent:#c9b6ff;--green:#14f195}
@@ -76,14 +76,25 @@ footer a{color:var(--dim)}
 <body>
 <nav><div class="wrap">
 <a class="brand" href="/"><img src="/icon.png" alt="" width="30" height="30">Blix Trade</a>
-<div class="links"><a href="/#tools">Tools</a><a class="hide-s" href="/solana-bubble-map/#demos">Live demo</a><a class="hide-s" href="https://github.com/blixtrade">GitHub</a><a href="https://blixvip.com/?utm_source=blixtrade-site&utm_medium=web&utm_campaign=nav">BLIX &rarr;</a></div>
+<div class="links"><a href="/#tools">Tools</a><a class="hide-s" href="/solana-bubble-map/#demos">Live demo</a><a class="hide-s" href="https://www.npmjs.com/org/blixtrade">npm</a><a class="hide-s" href="https://github.com/blixtrade">GitHub</a><a href="https://blixvip.com/?utm_source=blixtrade-site&utm_medium=web&utm_campaign=nav">BLIX &rarr;</a></div>
 </div></nav>
 <header class="hero"><div class="wrap">
 <p class="kicker">Free &middot; open source &middot; no API keys</p>
 <h1>Free Solana memecoin tools: bubble maps, rug checks, wallet tracking</h1>
-<p class="lede">27 small, zero-dependency open-source tools, SDKs, alert bots and MCP servers for Solana and pump.fun. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
-<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 27 repos on GitHub</a></div>
+<p class="lede">29 small, zero-dependency open-source tools, SDKs, alert bots and MCP servers for Solana and pump.fun. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
+<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 29 repos on GitHub</a></div>
 </div></header><main class="wrap">
+<h2 id="flagships">Start here &mdash; Flagship tools (live on npm)</h2><p>Run any CLI with zero install via <code>npx</code> or add our MCP servers to Claude / Cursor:</p><pre><code># Rug pull &amp; holder concentration check (0-100 risk score)
+npx -y solana-rug-checker &lt;mint&gt;
+
+# Zero-key Solana memecoin MCP server for Claude / Cursor
+claude mcp add pump-fun -- npx -y @blixtrade/pump-fun-mcp
+
+# Full 88-endpoint Memecoin API MCP server (hosted or stdio)
+claude mcp add memecoin -- npx -y memecoin-mcp-server
+
+# Zero-dependency JavaScript SDK
+npm install @blixtrade/memecoin-api</code></pre>
 <h2 id="tools">The tools</h2><div class="grid">
 <a class="card" href="/solana-bubble-map/"><h3>Solana Bubble Map</h3><p>Who holds a token, and which top holders are secretly the same person.</p><span class="go">Details &rarr;</span></a>
 <a class="card" href="/solana-wallet-tracker/"><h3>Solana Wallet Tracker</h3><p>Follow any wallets and see every buy and sell they make.</p><span class="go">Details &rarr;</span></a>
@@ -114,6 +125,8 @@ footer a{color:var(--dim)}
 <a class="card" href="https://github.com/blixtrade/memecoin-copycat-checker"><h3>memecoin-copycat-checker</h3><p>List every coin using the same ticker or name, oldest first, to spot copycats.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
 <a class="card" href="https://github.com/blixtrade/memecoin-portfolio-tracker"><h3>memecoin-portfolio-tracker</h3><p>Every pump.fun and launchpad coin a wallet holds, priced live in your terminal.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
 <a class="card" href="https://github.com/blixtrade/pumpfun-new-tokens"><h3>pumpfun-new-tokens</h3><p>Stream every new pump.fun launch as it happens with --watch or as a Node library.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-trending"><h3>memecoin-trending</h3><p>Trending memecoins, top gainers, losers and organic (non-bot) volume over 5m&ndash;24h.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/memecoin-holders"><h3>memecoin-holders</h3><p>Top 20 holders of any Solana coin with top-10/20/dev share and curve/pool flags.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
 </div>
 <h2>Live bubble maps</h2><p>Real holder maps made with the bubble map tool. Open one in your browser, no install.</p><div class="grid">
 <a class="card" href="/solana-bubble-map/bonk/"><h3>BONK bubble map</h3><p>Top holders, pools and linked wallets.</p><span class="go">Open the map &rarr;</span></a>
