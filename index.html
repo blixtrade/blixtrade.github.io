@@ -80,9 +80,9 @@ footer a{color:var(--dim)}
 </div></nav>
 <header class="hero"><div class="wrap">
 <p class="kicker">Free &middot; open source &middot; no API keys</p>
-<h1>Free Solana memecoin tools: bubble maps, rug checks, wallet tracking</h1>
-<p class="lede">34 small, zero-dependency open-source tools, SDKs, alert bots and MCP servers for Solana and pump.fun. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
-<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 34 repos on GitHub</a></div>
+<h1>Free multi-chain rug checkers &amp; Solana memecoin tools</h1>
+<p class="lede">39 small, zero-dependency open-source tools, multi-chain rug checkers (Solana, BNB, Robinhood Chain, Base, Ethereum, Sui &amp; TON), SDKs, alert bots and MCP servers. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
+<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 39 repos on GitHub</a></div>
 </div></header><main class="wrap">
 <h2 id="flagships">Start here &mdash; Flagship tools (live on npm)</h2><p>Run any CLI with zero install via <code>npx</code> or add our MCP servers to Claude / Cursor:</p><pre><code># Rug pull &amp; holder concentration check (0-100 risk score)
 npx -y solana-rug-checker &lt;mint&gt;
@@ -95,6 +95,14 @@ claude mcp add memecoin -- npx -y memecoin-mcp-server
 
 # Zero-dependency JavaScript SDK
 npm install @blixtrade/memecoin-api</code></pre>
+<h2 id="rug-checkers">Multi-Chain Rug Checkers (All Chains)</h2><p>Zero-dependency, zero-API-key rug pull &amp; honeypot scanners across EVM, Robinhood Chain, Solana, Sui and TON:</p><div class="grid">
+<a class="card" href="https://github.com/blixtrade/multichain-rug-checker"><h3>Multi-Chain Rug Checker</h3><p>Universal 15+ chain scanner: ETH, BNB, Base, Arbitrum, Polygon, Avalanche, Robinhood, Solana, Sui &amp; TON.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/bnb-rug-checker"><h3>BNB Rug Checker (BSC)</h3><p>BEP-20 &amp; Four.meme honeypot simulation, buy/sell taxes, mint, proxy &amp; LP lock scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/robinhood-rug-checker"><h3>Robinhood Chain Rug Checker</h3><p>Mainnet (4663) &amp; Testnet (46630) direct RPC bytecode disassembly, EIP-1967 proxy &amp; holder scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="/solana-rug-checker/"><h3>Solana Rug Checker</h3><p>Mint/freeze authorities, Token-2022 traps, holders, liquidity, --batch-file &amp; --csv.</p><span class="go">Details &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/base-rug-checker"><h3>Base Rug Checker</h3><p>Base (8453) Clanker, Virtuals, Aerodrome &amp; Uniswap honeypot and rug scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+<a class="card" href="https://github.com/blixtrade/eth-rug-checker"><h3>Ethereum Rug Checker</h3><p>Ethereum Mainnet (ERC-20) Uniswap buy/sell tax simulation, owner checks &amp; LP lock scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
+</div>
 <h2 id="tools">The tools</h2><div class="grid">
 <a class="card" href="/solana-bubble-map/"><h3>Solana Bubble Map</h3><p>Who holds a token, and which top holders are secretly the same person.</p><span class="go">Details &rarr;</span></a>
 <a class="card" href="/solana-wallet-tracker/"><h3>Solana Wallet Tracker</h3><p>Follow any wallets and see every buy and sell they make.</p><span class="go">Details &rarr;</span></a>
