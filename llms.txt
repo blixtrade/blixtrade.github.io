@@ -1,0 +1,27 @@
+# Blix Trade — Live Multi-Chain Rug Checker & 45 Free Open-Source Crypto Tools
+
+> Free, zero-dependency, zero-API-key crypto CLI tools, SDKs, browser scanners, and 11 native MCP servers across 16+ chains (Ethereum, Base, BNB, Arbitrum, Optimism, Polygon, Avalanche, Hyperliquid, Robinhood Chain, Solana, Sui, TON).
+
+- Live 16-Chain Browser Rug Checker & Hub: https://blixtrade.github.io/
+- Full Catalog (all 45 tools + install commands): https://blixtrade.github.io/llms-full.txt
+- GitHub Org: https://github.com/blixtrade
+- Memecoin API (88 endpoints + hosted MCP): https://memecoinapi.com
+- BLIX Terminal (0% fees): https://blixvip.com
+
+## Top Flagships
+
+- [hyperliquid-mcp](https://blixtrade.github.io/hyperliquid-mcp/): Hyperliquid CLI & MCP server: 230+ perp markets, funding APR scanner, L2 depth/spread, whale positions, PnL & fills.
+- [multichain-wallet-tracker](https://blixtrade.github.io/multichain-wallet-tracker/): 9-chain wallet net-worth scanner & MCP server: scans any 0x wallet across ETH, Base, Arb, OP, Polygon, BSC & Avax in parallel + Solana & TON.
+- [multichain-token-screener](https://blixtrade.github.io/multichain-token-screener/): 15+ chain DEX token screener & MCP server: trending pairs, cross-chain search, liquidity/volume/age filters.
+- [evm-gas-tracker](https://blixtrade.github.io/evm-gas-tracker/): 10-chain EVM EIP-1559 gas & USD tx cost estimator + MCP server: live Gwei tiers and transfer/swap USD costs.
+- [multichain-rug-checker](https://blixtrade.github.io/multichain-rug-checker/): Universal 16-chain rug pull & honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui & TON. HTML/MD/CSV reports, webhooks, zero deps.
+- [solana-rug-checker](https://blixtrade.github.io/solana-rug-checker/): Rug pull scanner for Solana and pump.fun tokens: mint and freeze authority, holder concentration, liquidity, Token-2022 traps, with a 0-100 risk score.
+- [base-rug-checker](https://blixtrade.github.io/base-rug-checker/): Rug pull & honeypot scanner + zero-key MCP server for Base (8453) — Clanker, Virtuals, Aerodrome & Uniswap: tax sim, Clanker LP locker, multi-RPC bytecode & HTML/MD reports.
+- [bnb-rug-checker](https://blixtrade.github.io/bnb-rug-checker/): Rug pull & honeypot scanner + zero-key MCP server for BNB Smart Chain (BSC / BEP-20), PancakeSwap & Four.meme: tax sim, PinkLock/UNCX LP lock, multi-RPC bytecode & HTML/MD reports.
+- [eth-rug-checker](https://blixtrade.github.io/eth-rug-checker/): Rug pull & honeypot scanner + zero-key MCP server for Ethereum Mainnet (ERC-20) & Uniswap: tax sim, UNCX/TeamFinance LP lock, EIP-1967/UUPS proxy check & HTML/MD reports.
+- [robinhood-rug-checker](https://blixtrade.github.io/robinhood-rug-checker/): Rug pull & bytecode scanner + zero-key MCP server for Robinhood Chain (Mainnet 4663 & Testnet 46630): direct RPC opcode disassembly, EIP-1967/Beacon/UUPS proxy, Blockscout & HTML/MD reports.
+- [pump-fun-mcp](https://blixtrade.github.io/pump-fun-mcp/): MCP server for Solana memecoin and pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades for Claude, Cursor and other AI assistants.
+- [memecoin-mcp-server](https://blixtrade.github.io/memecoin-mcp-server/): Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio.
+- [solana-bubble-map](https://blixtrade.github.io/solana-bubble-map/): Holder bubble map for any Solana or pump.fun token: top holders sized by supply share, with linked wallets grouped by shared funder.
+- [solana-pnl-tracker](https://blixtrade.github.io/solana-pnl-tracker/): Solana wallet PnL tracker: realized profit, open positions and win rate for any wallet's memecoin trades, computed from on-chain transactions.
+- [solana-wallet-tracker](https://blixtrade.github.io/solana-wallet-tracker/): Solana wallet tracker for the terminal: follow any wallets and see every memecoin buy and sell with size and USD value, with Discord alerts.

@@ -1,0 +1,366 @@
+# Blix Trade — Complete 45-Tool Catalog (llms-full.txt)
+
+Website: https://blixtrade.github.io/
+GitHub: https://github.com/blixtrade
+Memecoin API: https://memecoinapi.com
+Discord: https://discord.gg/grokbot
+
+## Hyperliquid MCP (hyperliquid-mcp)
+- Page: https://blixtrade.github.io/hyperliquid-mcp/
+- GitHub: https://github.com/blixtrade/hyperliquid-mcp
+- Category: Zero-Key · MCP
+- Description: Hyperliquid CLI & MCP server: 230+ perp markets, funding APR scanner, L2 depth/spread, whale positions, PnL & fills.
+- Run / Install: `npx -y github:blixtrade/hyperliquid-mcp`
+- MCP Server: Yes (stdio via `npx`)
+
+## Multichain Wallet Tracker (multichain-wallet-tracker)
+- Page: https://blixtrade.github.io/multichain-wallet-tracker/
+- GitHub: https://github.com/blixtrade/multichain-wallet-tracker
+- Category: Zero-Key · MCP
+- Description: 9-chain wallet net-worth scanner & MCP server: scans any 0x wallet across ETH, Base, Arb, OP, Polygon, BSC & Avax in parallel + Solana & TON.
+- Run / Install: `npx -y github:blixtrade/multichain-wallet-tracker`
+- MCP Server: Yes (stdio via `npx`)
+
+## Multichain Token Screener (multichain-token-screener)
+- Page: https://blixtrade.github.io/multichain-token-screener/
+- GitHub: https://github.com/blixtrade/multichain-token-screener
+- Category: Zero-Key · MCP
+- Description: 15+ chain DEX token screener & MCP server: trending pairs, cross-chain search, liquidity/volume/age filters.
+- Run / Install: `npx -y github:blixtrade/multichain-token-screener`
+- MCP Server: Yes (stdio via `npx`)
+
+## EVM Gas Tracker (evm-gas-tracker)
+- Page: https://blixtrade.github.io/evm-gas-tracker/
+- GitHub: https://github.com/blixtrade/evm-gas-tracker
+- Category: Zero-Key · MCP
+- Description: 10-chain EVM EIP-1559 gas & USD tx cost estimator + MCP server: live Gwei tiers and transfer/swap USD costs.
+- Run / Install: `npx -y github:blixtrade/evm-gas-tracker`
+- MCP Server: Yes (stdio via `npx`)
+
+## Multichain Rug Checker (multichain-rug-checker)
+- Page: https://blixtrade.github.io/multichain-rug-checker/
+- GitHub: https://github.com/blixtrade/multichain-rug-checker
+- Category: Zero-Key · MCP
+- Description: Universal 16-chain rug pull & honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui & TON. HTML/MD/CSV reports, webhooks, zero deps.
+- Run / Install: `npx -y github:blixtrade/multichain-rug-checker`
+- MCP Server: Yes (stdio via `npx`)
+
+## Solana Rug Checker (solana-rug-checker)
+- Page: https://blixtrade.github.io/solana-rug-checker/
+- GitHub: https://github.com/blixtrade/solana-rug-checker
+- Category: Zero-Key · MCP
+- Description: Rug pull scanner for Solana and pump.fun tokens: mint and freeze authority, holder concentration, liquidity, Token-2022 traps, with a 0-100 risk score.
+- Run / Install: `npx -y solana-rug-checker <MINT>`
+
+
+## Base Rug Checker (base-rug-checker)
+- Page: https://blixtrade.github.io/base-rug-checker/
+- GitHub: https://github.com/blixtrade/base-rug-checker
+- Category: Zero-Key · MCP
+- Description: Rug pull & honeypot scanner + zero-key MCP server for Base (8453) — Clanker, Virtuals, Aerodrome & Uniswap: tax sim, Clanker LP locker, multi-RPC bytecode & HTML/MD reports.
+- Run / Install: `npx -y github:blixtrade/base-rug-checker`
+- MCP Server: Yes (stdio via `npx`)
+
+## BNB Rug Checker (bnb-rug-checker)
+- Page: https://blixtrade.github.io/bnb-rug-checker/
+- GitHub: https://github.com/blixtrade/bnb-rug-checker
+- Category: Zero-Key · MCP
+- Description: Rug pull & honeypot scanner + zero-key MCP server for BNB Smart Chain (BSC / BEP-20), PancakeSwap & Four.meme: tax sim, PinkLock/UNCX LP lock, multi-RPC bytecode & HTML/MD reports.
+- Run / Install: `npx -y github:blixtrade/bnb-rug-checker`
+- MCP Server: Yes (stdio via `npx`)
+
+## ETH Rug Checker (eth-rug-checker)
+- Page: https://blixtrade.github.io/eth-rug-checker/
+- GitHub: https://github.com/blixtrade/eth-rug-checker
+- Category: Zero-Key · MCP
+- Description: Rug pull & honeypot scanner + zero-key MCP server for Ethereum Mainnet (ERC-20) & Uniswap: tax sim, UNCX/TeamFinance LP lock, EIP-1967/UUPS proxy check & HTML/MD reports.
+- Run / Install: `npx -y github:blixtrade/eth-rug-checker`
+- MCP Server: Yes (stdio via `npx`)
+
+## Robinhood Rug Checker (robinhood-rug-checker)
+- Page: https://blixtrade.github.io/robinhood-rug-checker/
+- GitHub: https://github.com/blixtrade/robinhood-rug-checker
+- Category: Zero-Key · MCP
+- Description: Rug pull & bytecode scanner + zero-key MCP server for Robinhood Chain (Mainnet 4663 & Testnet 46630): direct RPC opcode disassembly, EIP-1967/Beacon/UUPS proxy, Blockscout & HTML/MD reports.
+- Run / Install: `npx -y github:blixtrade/robinhood-rug-checker`
+- MCP Server: Yes (stdio via `npx`)
+
+## pump.fun MCP (pump-fun-mcp)
+- Page: https://blixtrade.github.io/pump-fun-mcp/
+- GitHub: https://github.com/blixtrade/pump-fun-mcp
+- Category: Zero-Key
+- Description: MCP server for Solana memecoin and pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades for Claude, Cursor and other AI assistants.
+- Run / Install: `npx -y @blixtrade/pump-fun-mcp`
+- MCP Server: Yes (stdio via `npx`)
+
+## Memecoin MCP Server (memecoin-mcp-server)
+- Page: https://blixtrade.github.io/memecoin-mcp-server/
+- GitHub: https://github.com/blixtrade/memecoin-mcp-server
+- Category: Memecoin API
+- Description: Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio.
+- Run / Install: `npx -y memecoin-mcp-server`
+- MCP Server: Yes (stdio via `npx`)
+
+## Solana Bubble Map (solana-bubble-map)
+- Page: https://blixtrade.github.io/solana-bubble-map/
+- GitHub: https://github.com/blixtrade/solana-bubble-map
+- Category: Zero-Key
+- Description: Holder bubble map for any Solana or pump.fun token: top holders sized by supply share, with linked wallets grouped by shared funder.
+- Run / Install: `npx -y github:blixtrade/solana-bubble-map`
+
+
+## Solana PnL Tracker (solana-pnl-tracker)
+- Page: https://blixtrade.github.io/solana-pnl-tracker/
+- GitHub: https://github.com/blixtrade/solana-pnl-tracker
+- Category: Zero-Key
+- Description: Solana wallet PnL tracker: realized profit, open positions and win rate for any wallet's memecoin trades, computed from on-chain transactions.
+- Run / Install: `npx -y github:blixtrade/solana-pnl-tracker`
+
+
+## Solana Wallet Tracker (solana-wallet-tracker)
+- Page: https://blixtrade.github.io/solana-wallet-tracker/
+- GitHub: https://github.com/blixtrade/solana-wallet-tracker
+- Category: Zero-Key
+- Description: Solana wallet tracker for the terminal: follow any wallets and see every memecoin buy and sell with size and USD value, with Discord alerts.
+- Run / Install: `npx -y github:blixtrade/solana-wallet-tracker`
+
+
+## Solana Whale Tracker (solana-whale-tracker)
+- Page: https://blixtrade.github.io/solana-whale-tracker/
+- GitHub: https://github.com/blixtrade/solana-whale-tracker
+- Category: Zero-Key
+- Description: Solana whale tracker for the terminal: big buys and sells on any token, net flow, and the wallets buying or dumping the most.
+- Run / Install: `npx -y github:blixtrade/solana-whale-tracker`
+
+
+## Memecoin Alert Bot (memecoin-alert-bot)
+- Page: https://blixtrade.github.io/memecoin-alert-bot/
+- GitHub: https://github.com/blixtrade/memecoin-alert-bot
+- Category: Zero-Key
+- Description: pump.fun alert bot for Telegram and Discord: new Solana memecoin launches and bonding-curve graduations, filtered and holder-checked.
+- Run / Install: `npx -y github:blixtrade/memecoin-alert-bot`
+
+
+## pump.fun Tracker (pump-fun-tracker)
+- Page: https://blixtrade.github.io/pump-fun-tracker/
+- GitHub: https://github.com/blixtrade/pump-fun-tracker
+- Category: Zero-Key
+- Description: Live pump.fun tracker for the terminal: every new Solana memecoin launch as it happens, with dev buy, market cap and filters.
+- Run / Install: `npx -y github:blixtrade/pump-fun-tracker`
+
+
+## Memecoin Paper Trading (memecoin-paper-trading)
+- Page: https://blixtrade.github.io/memecoin-paper-trading/
+- GitHub: https://github.com/blixtrade/memecoin-paper-trading
+- Category: Zero-Key
+- Description: Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.
+- Run / Install: `npx -y github:blixtrade/memecoin-paper-trading`
+
+
+## Solana Memecoin Screener (solana-memecoin-screener)
+- Page: https://blixtrade.github.io/solana-memecoin-screener/
+- GitHub: https://github.com/blixtrade/solana-memecoin-screener
+- Category: Zero-Key
+- Description: Solana memecoin screener for the terminal: trending, new and boosted tokens filtered by liquidity, market cap, volume, age and buyers.
+- Run / Install: `npx -y github:blixtrade/solana-memecoin-screener`
+
+
+## pump.fun Sniper Alerts (pumpfun-sniper-alerts)
+- Page: https://blixtrade.github.io/pumpfun-sniper-alerts/
+- GitHub: https://github.com/blixtrade/pumpfun-sniper-alerts
+- Category: Memecoin API
+- Description: pump.fun sniper alerts: get pinged the second a dev with a winning record launches a new coin (past graduations, graduation rate, dev buy). Alerts only, you decide what to buy.
+- Run / Install: `npx -y github:blixtrade/pumpfun-sniper-alerts`
+
+
+## Memecoin API (memecoin-api)
+- Page: https://blixtrade.github.io/memecoin-api/
+- GitHub: https://github.com/blixtrade/memecoin-api
+- Category: Memecoin API
+- Description: Memecoin API SDK for JavaScript: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending, live WebSocket.
+- Run / Install: `npm install @blixtrade/memecoin-api`
+
+
+## Memecoin API Python (memecoin-api-python)
+- Page: https://blixtrade.github.io/memecoin-api-python/
+- GitHub: https://github.com/blixtrade/memecoin-api-python
+- Category: Memecoin API
+- Description: Memecoin API for Python: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending. Standard library only.
+- Run / Install: `pip install memecoin-api`
+
+
+## Memecoin Telegram Bot (memecoin-telegram-bot)
+- Page: https://blixtrade.github.io/memecoin-telegram-bot/
+- GitHub: https://github.com/blixtrade/memecoin-telegram-bot
+- Category: Memecoin API
+- Description: Memecoin Telegram bot you can run in a minute: /price, /safety, /holders, /dev and /new for any Solana or pump.fun coin, right in your group chat. Zero dependencies.
+- Run / Install: `npx -y github:blixtrade/memecoin-telegram-bot`
+
+
+## pump.fun Discord Alerts (pumpfun-discord-alerts)
+- Page: https://blixtrade.github.io/pumpfun-discord-alerts/
+- GitHub: https://github.com/blixtrade/pumpfun-discord-alerts
+- Category: Memecoin API
+- Description: pump.fun Discord alerts: post every new launch or graduation (bonding curve completed, now on PumpSwap) to a Discord channel through a webhook, with filters. Zero dependencies.
+- Run / Install: `npx -y github:blixtrade/pumpfun-discord-alerts`
+
+
+## Smart Money Tracker (smart-money-tracker)
+- Page: https://blixtrade.github.io/smart-money-tracker/
+- GitHub: https://github.com/blixtrade/smart-money-tracker
+- Category: Memecoin API
+- Description: Smart money tracker for Solana memecoins: follow any wallets and see every pump.fun and memecoin buy and sell they make, live in your terminal. Copy-trading signals without a browser.
+- Run / Install: `npx -y github:blixtrade/smart-money-tracker`
+
+
+## Memecoin Portfolio Tracker (memecoin-portfolio-tracker)
+- Page: https://blixtrade.github.io/memecoin-portfolio-tracker/
+- GitHub: https://github.com/blixtrade/memecoin-portfolio-tracker
+- Category: Memecoin API
+- Description: Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login.
+- Run / Install: `npx -y github:blixtrade/memecoin-portfolio-tracker`
+
+
+## pump.fun API (pumpfun-api)
+- Page: https://blixtrade.github.io/pumpfun-api/
+- GitHub: https://github.com/blixtrade/pumpfun-api
+- Category: Memecoin API
+- Description: pump.fun API client for JavaScript: new launches, bonding curve progress, graduations, dev history, first buyers, bundles, holders and a live WebSocket stream, in one zero-dependency package.
+- Run / Install: `npm install pumpfun-api`
+
+
+## Memecoin Scanner (memecoin-scanner)
+- Page: https://blixtrade.github.io/memecoin-scanner/
+- GitHub: https://github.com/blixtrade/memecoin-scanner
+- Category: Memecoin API
+- Description: Memecoin scanner for Solana: watches every new pump.fun launch and flags the risky ones (mint or freeze authority on, top holders own too much, serial dev with no graduations) in your terminal.
+- Run / Install: `npx -y github:blixtrade/memecoin-scanner`
+
+
+## Memecoin Bundle Checker (memecoin-bundle-checker)
+- Page: https://blixtrade.github.io/memecoin-bundle-checker/
+- GitHub: https://github.com/blixtrade/memecoin-bundle-checker
+- Category: Memecoin API
+- Description: Detect bundled pump.fun launches: wallets that bought in the same block as the creator, the next blocks, and how much SOL they put in. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/memecoin-bundle-checker`
+
+
+## Memecoin Trending (memecoin-trending)
+- Page: https://blixtrade.github.io/memecoin-trending/
+- GitHub: https://github.com/blixtrade/memecoin-trending
+- Category: Memecoin API
+- Description: Trending memecoins, top gainers, losers, top volume and organic (real, not bot) volume on Solana and other chains, over 5m, 1h, 6h or 24h. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/memecoin-trending`
+
+
+## Memecoin Copycat Checker (memecoin-copycat-checker)
+- Page: https://blixtrade.github.io/memecoin-copycat-checker/
+- GitHub: https://github.com/blixtrade/memecoin-copycat-checker
+- Category: Memecoin API
+- Description: Find the original memecoin: list every coin using the same ticker or name, oldest first, with market cap and liquidity, so you buy the real one and not a copycat. Solana and pump.fun.
+- Run / Install: `npx -y github:blixtrade/memecoin-copycat-checker`
+
+
+## Memecoin Holders (memecoin-holders)
+- Page: https://blixtrade.github.io/memecoin-holders/
+- GitHub: https://github.com/blixtrade/memecoin-holders
+- Category: Memecoin API
+- Description: Top 20 holders of any Solana memecoin with their share of supply, the top 10 / top 20 / dev share, and the curve and pool wallets flagged. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/memecoin-holders`
+
+
+## Memecoin Honeypot Checker (memecoin-honeypot-checker)
+- Page: https://blixtrade.github.io/memecoin-honeypot-checker/
+- GitHub: https://github.com/blixtrade/memecoin-honeypot-checker
+- Category: Memecoin API
+- Description: Honeypot check for Solana memecoins: quotes a 0.1 SOL buy and selling it straight back, so you know if you can sell and what the round trip costs.
+- Run / Install: `npx -y github:blixtrade/memecoin-honeypot-checker`
+
+
+## Memecoin Launchpad Tracker (memecoin-launchpad-tracker)
+- Page: https://blixtrade.github.io/memecoin-launchpad-tracker/
+- GitHub: https://github.com/blixtrade/memecoin-launchpad-tracker
+- Category: Memecoin API
+- Description: New coins from every Solana launchpad in one feed: pump.fun, LetsBonk, Bags, Believe, Moonshot, Meteora, Jup Studio and more, or just one. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/memecoin-launchpad-tracker`
+
+
+## Memecoin Price (memecoin-price)
+- Page: https://blixtrade.github.io/memecoin-price/
+- GitHub: https://github.com/blixtrade/memecoin-price
+- Category: Memecoin API
+- Description: Live price of any Solana memecoin in USD and SOL with 24h change and liquidity, or up to 50 coins in one call. Simple CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/memecoin-price`
+
+
+## Memecoin Safety Score (memecoin-safety-score)
+- Page: https://blixtrade.github.io/memecoin-safety-score/
+- GitHub: https://github.com/blixtrade/memecoin-safety-score
+- Category: Memecoin API
+- Description: One 0-99 score for whether you could sell a Solana memecoin after buying it, with the plain facts behind it: authorities, holders, bundles, dev record.
+- Run / Install: `npx -y github:blixtrade/memecoin-safety-score`
+
+
+## Memecoin Wallet PnL (memecoin-wallet-pnl)
+- Page: https://blixtrade.github.io/memecoin-wallet-pnl/
+- GitHub: https://github.com/blixtrade/memecoin-wallet-pnl
+- Category: Memecoin API
+- Description: Profit and loss for any Solana wallet on any memecoin: SOL spent and got back, realized PnL, open position, from the wallet's own trades on chain.
+- Run / Install: `npx -y github:blixtrade/memecoin-wallet-pnl`
+
+
+## pump.fun Bonding Curve (pumpfun-bonding-curve)
+- Page: https://blixtrade.github.io/pumpfun-bonding-curve/
+- GitHub: https://github.com/blixtrade/pumpfun-bonding-curve
+- Category: Memecoin API
+- Description: Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/pumpfun-bonding-curve`
+
+
+## pump.fun Creator Fees (pumpfun-creator-fees)
+- Page: https://blixtrade.github.io/pumpfun-creator-fees/
+- GitHub: https://github.com/blixtrade/pumpfun-creator-fees
+- Category: Memecoin API
+- Description: Check how much SOL in pump.fun creator fees (creator rewards) a wallet has not claimed yet, on the bonding curve and PumpSwap, read on chain.
+- Run / Install: `npx -y github:blixtrade/pumpfun-creator-fees`
+
+
+## pump.fun Dev Checker (pumpfun-dev-checker)
+- Page: https://blixtrade.github.io/pumpfun-dev-checker/
+- GitHub: https://github.com/blixtrade/pumpfun-dev-checker
+- Category: Memecoin API
+- Description: Check the dev behind any pump.fun coin: how many coins they launched and graduated before, and whether they sold. Did the dev dump? CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/pumpfun-dev-checker`
+
+
+## pump.fun Graduation Tracker (pumpfun-graduation-tracker)
+- Page: https://blixtrade.github.io/pumpfun-graduation-tracker/
+- GitHub: https://github.com/blixtrade/pumpfun-graduation-tracker
+- Category: Memecoin API
+- Description: Track pump.fun coins about to graduate (80%+ through the bonding curve) and the ones that just migrated to PumpSwap. CLI and Node library.
+- Run / Install: `npx -y github:blixtrade/pumpfun-graduation-tracker`
+
+
+## pump.fun New Tokens (pumpfun-new-tokens)
+- Page: https://blixtrade.github.io/pumpfun-new-tokens/
+- GitHub: https://github.com/blixtrade/pumpfun-new-tokens
+- Category: Memecoin API
+- Description: Get every new pump.fun token as it launches: name, ticker, market cap, curve progress and creator, as a CLI with --watch or a Node library.
+- Run / Install: `npx -y github:blixtrade/pumpfun-new-tokens`
+
+
+## pump.fun Sniper Checker (pumpfun-sniper-checker)
+- Page: https://blixtrade.github.io/pumpfun-sniper-checker/
+- GitHub: https://github.com/blixtrade/pumpfun-sniper-checker
+- Category: Memecoin API
+- Description: See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders.
+- Run / Install: `npx -y github:blixtrade/pumpfun-sniper-checker`
+
+
+## pump.fun Stream (pumpfun-stream)
+- Page: https://blixtrade.github.io/pumpfun-stream/
+- GitHub: https://github.com/blixtrade/pumpfun-stream
+- Category: Memecoin API
+- Description: Stream pump.fun launches, graduations and a coin's trades live over one WebSocket, the moment they land on chain. CLI and Node library, with an HTTP fallback.
+- Run / Install: `npx -y github:blixtrade/pumpfun-stream`
+

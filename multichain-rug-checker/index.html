@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multichain Rug Checker — Free Open-Source Crypto Tool | Blix Trade</title>
+<meta name="description" content="Universal 16-chain rug pull &amp; honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui &amp; TON. HTML/MD/CSV reports, webhooks, zero deps.">
+<link rel="canonical" href="https://blixtrade.github.io/multichain-rug-checker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blix Trade">
+<meta property="og:title" content="Multichain Rug Checker | Blix Trade">
+<meta property="og:description" content="Universal 16-chain rug pull &amp; honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui &amp; TON. HTML/MD/CSV reports, webhooks, zero deps.">
+<meta property="og:url" content="https://blixtrade.github.io/multichain-rug-checker/">
+<meta property="og:image" content="https://raw.githubusercontent.com/blixtrade/multichain-rug-checker/main/assets/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multichain Rug Checker | Blix Trade">
+<meta name="twitter:description" content="Universal 16-chain rug pull &amp; honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui &amp; TON. HTML/MD/CSV reports, webhooks, zero deps.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/blixtrade/multichain-rug-checker/main/assets/hero.png">
+<meta name="theme-color" content="#0b0b14">
+<link rel="icon" href="/icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Multichain Rug Checker","description":"Universal 16-chain rug pull & honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui & TON. HTML/MD/CSV reports, webhooks, zero deps.","applicationCategory":"FinanceApplication","operatingSystem":"Windows, macOS, Linux","url":"https://blixtrade.github.io/multichain-rug-checker/","downloadUrl":"https://github.com/blixtrade/multichain-rug-checker","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Blix Trade","url":"https://github.com/blixtrade"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Multichain Rug Checker free and open-source?","acceptedAnswer":{"@type":"Answer","text":"Yes. Multichain Rug Checker is MIT licensed, open-source under @blixtrade, and ships with zero external runtime dependencies and zero API keys required."}},{"@type":"Question","name":"How do I run Multichain Rug Checker?","acceptedAnswer":{"@type":"Answer","text":"Run npx -y github:blixtrade/multichain-rug-checker from your terminal (requires Node.js 20/22+). It also works as a native MCP server inside Claude Desktop, Cursor, and Windsurf."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Blix Trade","item":"https://blixtrade.github.io/"},{"@type":"ListItem","position":2,"name":"Multichain Rug Checker","item":"https://blixtrade.github.io/multichain-rug-checker/"}]}</script>
+<style>
+:root{--bg:#0b0b14;--panel:#121220;--panel2:#17172a;--line:#25253d;--text:#ececf4;--dim:#9d9db8;--accent:#c9b6ff;--green:#14f195}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:#fff;text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+nav{border-bottom:1px solid var(--line);background:rgba(11,11,20,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:7px}
+nav .links{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}
+nav .links a{color:var(--dim)}
+nav .links a:hover{color:#fff;text-decoration:none}
+.hero{padding:34px 0 18px}
+.kicker{color:var(--green);font-weight:700;font-size:12px;letter-spacing:.9px;text-transform:uppercase;margin:0 0 8px}
+h1{font-size:clamp(28px,4.5vw,44px);line-height:1.12;margin:0 0 12px;letter-spacing:-.5px}
+.lede{font-size:18px;color:#cfcfe2;max-width:780px;margin:0 0 18px}
+.banner{width:100%;border-radius:16px;border:1px solid var(--line);display:block;margin:18px 0 16px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.icons{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 22px}
+.icons img{width:28px;height:28px;object-fit:contain;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--text);background:var(--panel);cursor:pointer;text-decoration:none}
+.btn:hover{border-color:var(--accent);color:#fff;text-decoration:none}
+.btn.go{background:var(--green);color:#06120c;border-color:var(--green);font-weight:700}
+.btn.go:hover{filter:brightness(1.06);color:#06120c}
+h2{font-size:22px;margin:34px 0 12px;letter-spacing:-.2px}
+.codebox{position:relative;background:#0d0d18;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 16px}
+.codebox pre{margin:0;overflow-x:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#e2e8f0}
+.copy-btn{position:absolute;top:10px;right:10px;padding:5px 10px;border-radius:7px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:12px;font-weight:600;cursor:pointer}
+.copy-btn:hover{border-color:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;color:var(--text);text-decoration:none}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card h3{margin:0 0 6px;font-size:16px;color:#fff}
+.card p{margin:0 0 10px;font-size:13.5px;color:var(--dim);line-height:1.45}
+.card .go{color:var(--green);font-weight:600;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:46px;padding:22px 0 36px;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="/"><img src="/icon.png" alt="Blix Trade"><span>Blix Trade</span></a>
+  <div class="links">
+    <a href="/#scanner">Live 16-Chain Scanner</a>
+    <a href="/#mcp-builder">MCP Config Builder</a>
+    <a href="/#tools">All 45 Tools</a>
+    <a href="https://github.com/blixtrade/multichain-rug-checker">GitHub Repo ↗</a>
+    <a href="https://blixvip.com/?utm_source=blixtrade-site&amp;utm_medium=tool-nav">Open BLIX ↗</a>
+  </div>
+</div></nav>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Zero-Key · MCP · Zero Dependencies · MIT License</p>
+    <h1>Multichain Rug Checker</h1>
+    <p class="lede">Universal 16-chain rug pull &amp; honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui &amp; TON. HTML/MD/CSV reports, webhooks, zero deps.</p>
+    <img class="banner" src="https://raw.githubusercontent.com/blixtrade/multichain-rug-checker/main/assets/hero.png" alt="Multichain Rug Checker hero banner" loading="eager">
+    <div class="icons"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/ethereum.png" alt="ethereum" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/bnb.png" alt="bnb" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/base.png" alt="base" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/arbitrum.png" alt="arbitrum" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/optimism.png" alt="optimism" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/polygon.png" alt="polygon" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/robinhood.svg" alt="robinhood" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/solana.png" alt="solana" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/sui.png" alt="sui" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/ton.png" alt="ton" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/claude.svg" alt="claude" width="28" height="28"><img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/icons/cursor.svg" alt="cursor" width="28" height="28"></div>
+    <div class="btns">
+      <a class="btn go" href="https://github.com/blixtrade/multichain-rug-checker">View on GitHub ↗</a>
+      <a class="btn" href="/#scanner">Try Live 16-Chain Web Scanner</a>
+      <a class="btn" href="https://github.com/blixtrade/multichain-rug-checker/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">Good First Issues</a>
+      <a class="btn" href="https://discord.gg/grokbot">Join Discord</a>
+    </div>
+  </section>
+
+  <h2>Quick Start</h2>
+  <div class="codebox">
+    <button type="button" class="copy-btn" data-copy="npx -y github:blixtrade/multichain-rug-checker">Copy</button>
+    <pre><code>npx -y github:blixtrade/multichain-rug-checker</code></pre>
+  </div>
+
+  <h2>Claude Desktop / Cursor / Windsurf MCP Config</h2>
+  <p style="color:var(--dim);margin:0 0 10px">Paste into <code>claude_desktop_config.json</code> or <code>.cursor/mcp.json</code> — zero API keys required:</p>
+  <div class="codebox">
+    <button type="button" class="copy-btn" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;multichain-rug-checker&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:blixtrade/multichain-rug-checker&quot;,
+        &quot;--mcp&quot;
+      ]
+    }
+  }
+}">Copy JSON</button>
+    <pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;multichain-rug-checker&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:blixtrade/multichain-rug-checker&quot;,
+        &quot;--mcp&quot;
+      ]
+    }
+  }
+}</code></pre>
+  </div>
+
+  <h2>Related Blix Trade Tools</h2>
+  <div class="grid"><a class="card" href="/hyperliquid-mcp/"><h3>Hyperliquid MCP</h3><p>Hyperliquid CLI &amp; MCP server: 230+ perp markets, funding APR scanner, L2 depth/spread, whale positions, PnL &amp; fills.</p><span class="go">View tool →</span></a><a class="card" href="/multichain-wallet-tracker/"><h3>Multichain Wallet Tracker</h3><p>9-chain wallet net-worth scanner &amp; MCP server: scans any 0x wallet across ETH, Base, Arb, OP, Polygon, BSC &amp; Avax in parallel</p><span class="go">View tool →</span></a><a class="card" href="/multichain-token-screener/"><h3>Multichain Token Screener</h3><p>15+ chain DEX token screener &amp; MCP server: trending pairs, cross-chain search, liquidity/volume/age filters.</p><span class="go">View tool →</span></a><a class="card" href="/evm-gas-tracker/"><h3>EVM Gas Tracker</h3><p>10-chain EVM EIP-1559 gas &amp; USD tx cost estimator + MCP server: live Gwei tiers and transfer/swap USD costs.</p><span class="go">View tool →</span></a><a class="card" href="/solana-rug-checker/"><h3>Solana Rug Checker</h3><p>Rug pull scanner for Solana and pump.fun tokens: mint and freeze authority, holder concentration, liquidity, Token-2022 traps</p><span class="go">View tool →</span></a><a class="card" href="/base-rug-checker/"><h3>Base Rug Checker</h3><p>Rug pull &amp; honeypot scanner + zero-key MCP server for Base (8453) — Clanker, Virtuals, Aerodrome &amp; Uniswap: tax sim, Clanker </p><span class="go">View tool →</span></a></div>
+</main>
+
+<footer><div class="wrap">
+  <p><a href="/">← Back to all 45 Blix Trade tools</a> · <a href="https://github.com/blixtrade">@blixtrade</a> · <a href="https://memecoinapi.com">memecoinapi.com</a> · <a href="https://blixvip.com/?utm_source=blixtrade-site&amp;utm_medium=tool-footer">BLIX Terminal</a></p>
+  <p>Open-source MIT software. Research tooling, not financial advice.</p>
+</div></footer>
+
+<script>
+document.querySelectorAll('.copy-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    navigator.clipboard?.writeText(btn.dataset.copy);
+    const prev = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = prev; }, 1400);
+  });
+});
+</script>
+</body>
+</html>
