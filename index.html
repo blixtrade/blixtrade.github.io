@@ -3,156 +3,549 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Solana Memecoin Tools: Bubble Maps, Rug Checker, Wallet Tracker | Blix Trade</title>
-<meta name="description" content="Free, open-source Solana and pump.fun tools: holder bubble maps, a rug pull checker, wallet, PnL and whale trackers, a memecoin screener, alerts and an MCP server. No API keys.">
+<title>Blix Trade — Live Multi-Chain Rug Checker &amp; 41 Free Open-Source Crypto Tools</title>
+<meta name="description" content="Scan any token across 16 blockchains (Solana, Ethereum, BNB, Base, Arbitrum, Robinhood Chain, Sui, TON) right in your browser — plus 41 free zero-dependency CLI tools, SDKs, and MCP servers.">
 <link rel="canonical" href="https://blixtrade.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blix Trade">
-<meta property="og:title" content="Free Solana Memecoin Tools: Bubble Maps, Rug Checker, Wallet Tracker | Blix Trade">
-<meta property="og:description" content="Free, open-source Solana and pump.fun tools: holder bubble maps, a rug pull checker, wallet, PnL and whale trackers, a memecoin screener, alerts and an MCP server. No API keys.">
+<meta property="og:title" content="Blix Trade — Live Multi-Chain Rug Checker &amp; 41 Open-Source Crypto Tools">
+<meta property="og:description" content="Free browser rug pull &amp; honeypot scanner for 16 chains + 41 zero-dependency CLI tools, SDKs, and MCP servers.">
 <meta property="og:url" content="https://blixtrade.github.io/">
 <meta property="og:image" content="https://blixtrade.github.io/og/home.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Solana Memecoin Tools: Bubble Maps, Rug Checker, Wallet Tracker | Blix Trade">
-<meta name="twitter:description" content="Free, open-source Solana and pump.fun tools: holder bubble maps, a rug pull checker, wallet, PnL and whale trackers, a memecoin screener, alerts and an MCP server. No API keys.">
-<meta name="twitter:image" content="https://blixtrade.github.io/og/home.png">
 <meta name="theme-color" content="#0b0b14">
 <link rel="icon" href="/icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Blix Trade", "url": "https://blixtrade.github.io/", "logo": "https://blixtrade.github.io/icon.png", "sameAs": ["https://github.com/blixtrade", "https://www.npmjs.com/org/blixtrade", "https://blixvip.com"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://blixtrade.github.io/solana-bubble-map/", "name": "Solana Bubble Map"}, {"@type": "ListItem", "position": 2, "url": "https://blixtrade.github.io/solana-wallet-tracker/", "name": "Solana Wallet Tracker"}, {"@type": "ListItem", "position": 3, "url": "https://blixtrade.github.io/solana-rug-checker/", "name": "Solana Rug Checker"}, {"@type": "ListItem", "position": 4, "url": "https://blixtrade.github.io/pump-fun-tracker/", "name": "pump.fun Tracker"}, {"@type": "ListItem", "position": 5, "url": "https://blixtrade.github.io/solana-whale-tracker/", "name": "Solana Whale Tracker"}, {"@type": "ListItem", "position": 6, "url": "https://blixtrade.github.io/solana-memecoin-screener/", "name": "Solana Memecoin Screener"}, {"@type": "ListItem", "position": 7, "url": "https://blixtrade.github.io/solana-pnl-tracker/", "name": "Solana PnL Tracker"}, {"@type": "ListItem", "position": 8, "url": "https://blixtrade.github.io/memecoin-alert-bot/", "name": "Memecoin Alert Bot"}, {"@type": "ListItem", "position": 9, "url": "https://blixtrade.github.io/memecoin-paper-trading/", "name": "Memecoin Paper Trading"}, {"@type": "ListItem", "position": 10, "url": "https://blixtrade.github.io/pump-fun-mcp/", "name": "pump.fun MCP Server"}]}</script>
 <style>
-:root{--bg:#0b0b14;--panel:#12121e;--line:#24243a;--text:#ececf4;--dim:#a2a2ba;--accent:#c9b6ff;--green:#14f195}
+:root{
+  --bg:#0b0b14;--panel:#121220;--panel2:#17172a;--line:#25253d;--text:#ececf4;--dim:#9d9db8;
+  --accent:#c9b6ff;--green:#14f195;--amber:#fbbf24;--red:#f87171;--blue:#60a5fa;
+}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent)}
-a:hover{color:#fff}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;letter-spacing:.3px}
-.brand img{width:30px;height:30px;border-radius:8px}
-nav .links{display:flex;gap:18px;font-size:15px}
-nav .links a{color:var(--dim);text-decoration:none}
-nav .links a:hover{color:#fff}
-header.hero{padding:56px 0 28px}
-.kicker{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 10px}
-h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 16px;letter-spacing:-.5px}
-h2{font-size:24px;margin:44px 0 14px;letter-spacing:-.2px}
-h3{font-size:18px;margin:0 0 6px}
-.lede{font-size:19px;color:#cfcfe0;max-width:760px;margin:0}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
-.btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px;border:1px solid var(--line);color:var(--text);background:var(--panel)}
-.btn:hover{border-color:var(--accent);color:#fff}
-.btn.go{background:var(--green);color:#06120c;border-color:var(--green)}
-.btn.go:hover{filter:brightness(1.08);color:#06120c}
-ul.facts{padding-left:20px;margin:0}
-ul.facts li{margin:0 0 8px}
-code{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#1b1b2b;padding:2px 6px;border-radius:5px;color:#e4dcff}
-pre{background:#0f0f1a;border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#d8d8e8;margin:0}
-pre code{background:none;padding:0;color:inherit;font:inherit}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--text);display:block;min-width:0}
-a.card:hover{border-color:var(--accent)}
-.card p{color:var(--dim);margin:0;font-size:15px}
-.card .go{color:var(--green);font-weight:600;font-size:14px;margin-top:10px;display:block}
-.shot{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
-figure{margin:0}
-figcaption{color:var(--dim);font-size:14px;margin-top:8px}
-details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px}
-summary{cursor:pointer;font-weight:600}
-details p{margin:10px 0 0;color:#cfcfe0}
-.cta{background:linear-gradient(135deg,#1a1430,#101826);border:1px solid #3a2f63;border-radius:16px;padding:26px;margin:48px 0 0}
-.cta h2{margin-top:0}
-.cta p{color:#cfcfe0;margin:0}
-.note{color:var(--dim);font-size:14px}
-footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;color:var(--dim);font-size:14px}
-footer a{color:var(--dim)}
-@media (max-width:560px){nav .links a.hide-s{display:none}header.hero{padding-top:36px}body{font-size:16px}}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:#fff;text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+nav{border-bottom:1px solid var(--line);background:rgba(11,11,20,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;letter-spacing:.2px;text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:7px}
+nav .links{display:flex;gap:14px;font-size:14px;flex-wrap:wrap}
+nav .links a{color:var(--dim)}
+nav .links a:hover{color:#fff;text-decoration:none}
+
+.hero{padding:36px 0 18px}
+.kicker{color:var(--green);font-weight:700;font-size:12px;letter-spacing:.9px;text-transform:uppercase;margin:0 0 8px}
+h1{font-size:clamp(26px,4.5vw,42px);line-height:1.12;margin:0 0 10px;letter-spacing:-.5px}
+.lede{font-size:17px;color:#c9c9dc;max-width:740px;margin:0}
+
+.scanner{margin:22px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.scan-row{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+.scan-row input{flex:1 1 280px;min-width:0;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#090912;color:var(--text);font:15px ui-monospace,SFMono-Regular,Menlo,monospace}
+.scan-row input:focus,.scan-row select:focus{outline:none;border-color:var(--green)}
+.scan-row select{flex:0 1 205px;min-width:190px;padding:12px 12px;border-radius:10px;border:1px solid var(--line);background:#090912;color:var(--text);font-size:14px}
+.scan-btn{padding:12px 20px;border-radius:10px;border:0;background:var(--green);color:#06120c;font-weight:700;font-size:15px;cursor:pointer;white-space:nowrap}
+.scan-btn:hover{filter:brightness(1.06)}
+.scan-btn:disabled{opacity:.6;cursor:wait}
+.examples{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:13px;color:var(--dim)}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:5px 10px;border-radius:999px;font-size:12px;cursor:pointer}
+.chip:hover{border-color:var(--accent);color:#fff}
+
+.status-box{margin-top:16px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:#0d0d18;font-size:14px;display:none}
+.status-box.show{display:flex;align-items:center;gap:10px}
+.status-box.err{border-color:#7f1d1d;background:rgba(127,29,29,.18);color:#fecaca}
+.spinner{width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--green);border-radius:50%;animation:spin .7s linear infinite;flex:0 0 16px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.result{margin-top:18px;display:none;border-top:1px solid var(--line);padding-top:18px}
+.result.show{display:block}
+.res-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.res-meta{flex:1 1 280px;min-width:0}
+.res-meta h2{margin:0 0 4px;font-size:21px;line-height:1.25}
+.res-meta .sym{color:var(--dim);font-weight:500}
+.res-addr{display:inline-block;font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--dim);background:#090912;border:1px solid var(--line);padding:3px 8px;border-radius:6px;word-break:break-all;margin-top:4px;max-width:100%}
+.metrics{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.pill{font-size:12px;padding:4px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:#d7d7ea}
+.pill.chain{background:#172554;border-color:#2563eb;color:#bfdbfe;font-weight:600}
+.res-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mini-btn{padding:6px 11px;border-radius:8px;border:1px solid var(--line);background:#0d0d18;color:var(--text);font-size:12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.mini-btn:hover{border-color:var(--accent);color:#fff;text-decoration:none}
+.findings{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.finding{display:flex;gap:10px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#0d0d18;font-size:14px}
+.finding.danger{border-color:#7f1d1d;background:rgba(127,29,29,.16)}
+.finding.warn{border-color:#713f12;background:rgba(113,63,18,.16)}
+.finding.ok{border-color:#14532d;background:rgba(20,83,45,.12)}
+.finding .ico{font-weight:700;width:16px;flex:0 0 16px;text-align:center}
+.finding.danger .ico{color:var(--red)}
+.finding.warn .ico{color:var(--amber)}
+.finding.ok .ico{color:var(--green)}
+.finding .fbody{min-width:0;flex:1}
+.finding .ftitle{font-weight:600;color:#f5f5fa}
+.finding .pts{margin-left:6px;font:11px ui-monospace,monospace;padding:1px 6px;border-radius:999px;background:rgba(248,113,113,.2);color:#fca5a5}
+.finding .fdetail{font-size:13px;color:var(--dim);margin-top:2px}
+.res-note{margin-top:10px;font-size:12px;color:var(--amber)}
+
+.mcp-banner{margin:24px 0 0;background:linear-gradient(135deg,#131326,#101a24);border:1px solid #2a2a4a;border-radius:14px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.mcp-banner code{display:inline-block;background:#090912;border:1px solid var(--line);padding:6px 10px;border-radius:8px;font-size:13px;color:var(--green);word-break:break-all;max-width:100%}
+
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:40px 0 14px}
+.sec-head h2{margin:0;font-size:24px;letter-spacing:-.3px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--dim);font-size:13px;font-weight:600;cursor:pointer}
+.tab.active,.tab:hover{border-color:var(--accent);color:#fff;background:var(--panel2)}
+.search{flex:1 1 210px;min-width:180px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:#090912;color:var(--text);font-size:14px}
+.search:focus{outline:none;border-color:var(--accent)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s;min-width:0}
+.card:hover{border-color:var(--accent);transform:translateY(-1px);text-decoration:none}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.card h3{margin:0;font-size:16px;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{font-size:11px;padding:2px 7px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--accent);white-space:nowrap;flex-shrink:0}
+.tag.free{color:var(--green);border-color:#1b4332;background:#0d2219}
+.card p{margin:0 0 12px;font-size:13.5px;color:var(--dim);line-height:1.45}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--accent);font-weight:600}
+.empty-msg{grid-column:1/-1;padding:26px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--dim)}
+
+.cta{margin:40px 0 20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.cta h2{margin:0 0 8px;font-size:21px}
+.cta p{margin:0 0 14px;color:var(--dim)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap}
+.btn-primary{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--green);color:#06120c;font-weight:700;text-decoration:none;font-size:14px}
+.btn-primary:hover{filter:brightness(1.06);color:#06120c;text-decoration:none}
+.btn-ghost{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--line);color:var(--text);font-weight:600;text-decoration:none;font-size:14px}
+.btn-ghost:hover{border-color:var(--accent);color:#fff;text-decoration:none}
+
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 36px;font-size:13px;color:var(--dim)}
+footer p{margin:0 0 6px}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-<a class="brand" href="/"><img src="/icon.png" alt="" width="30" height="30">Blix Trade</a>
-<div class="links"><a href="/#tools">Tools</a><a class="hide-s" href="/solana-bubble-map/#demos">Live demo</a><a class="hide-s" href="https://www.npmjs.com/org/blixtrade">npm</a><a class="hide-s" href="https://github.com/blixtrade">GitHub</a><a href="https://blixvip.com/?utm_source=blixtrade-site&utm_medium=web&utm_campaign=nav">BLIX &rarr;</a></div>
+  <a class="brand" href="/"><img src="/icon.png" alt="Blix Trade"><span>Blix Trade</span></a>
+  <div class="links">
+    <a href="#scanner">Live Scanner</a>
+    <a href="#tools">All 41 Tools</a>
+    <a href="#bubble-maps">Bubble Maps</a>
+    <a href="https://github.com/blixtrade">GitHub</a>
+    <a href="https://blixvip.com/?utm_source=blixtrade-site&amp;utm_medium=nav">Open BLIX ↗</a>
+  </div>
 </div></nav>
-<header class="hero"><div class="wrap">
-<p class="kicker">Free &middot; open source &middot; no API keys</p>
-<h1>Free multi-chain rug checkers &amp; Solana memecoin tools</h1>
-<p class="lede">39 small, zero-dependency open-source tools, multi-chain rug checkers (Solana, BNB, Robinhood Chain, Base, Ethereum, Sui &amp; TON), SDKs, alert bots and MCP servers. Built on Node 22 or Python stdlib with offline test suites and MIT licenses.</p>
-<div class="btns"><a class="btn go" href="/solana-bubble-map/#demos">Try a live bubble map</a><a class="btn" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a><a class="btn" href="https://github.com/blixtrade">All 39 repos on GitHub</a></div>
-</div></header><main class="wrap">
-<h2 id="flagships">Start here &mdash; Flagship tools (live on npm)</h2><p>Run any CLI with zero install via <code>npx</code> or add our MCP servers to Claude / Cursor:</p><pre><code># Rug pull &amp; holder concentration check (0-100 risk score)
-npx -y solana-rug-checker &lt;mint&gt;
 
-# Zero-key Solana memecoin MCP server for Claude / Cursor
-claude mcp add pump-fun -- npx -y @blixtrade/pump-fun-mcp
+<main class="wrap">
+  <section class="hero" id="scanner">
+    <p class="kicker">Zero API Keys · Zero Dependencies · 16 Chains</p>
+    <h1>Live Multi-Chain Rug Checker &amp; Open-Source Crypto Toolkit</h1>
+    <p class="lede">Paste any Solana, Ethereum, BNB, Base, Arbitrum, Robinhood Chain, Sui, or TON token address to inspect honeypots, taxes, mint/freeze authorities, proxy upgrades, and liquidity right in your browser.</p>
 
-# Full 88-endpoint Memecoin API MCP server (hosted or stdio)
-claude mcp add memecoin -- npx -y memecoin-mcp-server
+    <div class="scanner">
+      <form id="scan-form" class="scan-row">
+        <input id="addr-input" type="text" placeholder="Paste token address (0x…, Solana mint, Sui type, or TON jetton)…" autocomplete="off" spellcheck="false" aria-label="Token address">
+        <select id="chain-select" aria-label="Blockchain">
+          <option value="auto">Auto-detect chain</option>
+          <option value="solana">Solana</option>
+          <option value="ethereum">Ethereum (1)</option>
+          <option value="bsc">BNB Chain (56)</option>
+          <option value="base">Base (8453)</option>
+          <option value="arbitrum">Arbitrum (42161)</option>
+          <option value="optimism">Optimism (10)</option>
+          <option value="polygon">Polygon (137)</option>
+          <option value="avalanche">Avalanche (43114)</option>
+          <option value="robinhood">Robinhood (4663)</option>
+          <option value="sui">Sui</option>
+          <option value="ton">TON</option>
+        </select>
+        <button id="scan-btn" class="scan-btn" type="submit">Scan Token</button>
+      </form>
+      <div class="examples">
+        <span>Try live:</span>
+        <button type="button" class="chip" data-addr="0x6982508145454Ce325dDbE47a25d4ec3d2311933" data-chain="ethereum">PEPE (ETH)</button>
+        <button type="button" class="chip" data-addr="0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82" data-chain="bsc">CAKE (BSC)</button>
+        <button type="button" class="chip" data-addr="0x532f27101965dd16442E59d40670FaF5eBB142E4" data-chain="base">BRETT (Base)</button>
+        <button type="button" class="chip" data-addr="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" data-chain="solana">BONK (Solana)</button>
+      </div>
 
-# Zero-dependency JavaScript SDK
-npm install @blixtrade/memecoin-api</code></pre>
-<h2 id="rug-checkers">Multi-Chain Rug Checkers (All Chains)</h2><p>Zero-dependency, zero-API-key rug pull &amp; honeypot scanners across EVM, Robinhood Chain, Solana, Sui and TON:</p><div class="grid">
-<a class="card" href="https://github.com/blixtrade/multichain-rug-checker"><h3>Multi-Chain Rug Checker</h3><p>Universal 15+ chain scanner: ETH, BNB, Base, Arbitrum, Polygon, Avalanche, Robinhood, Solana, Sui &amp; TON.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/bnb-rug-checker"><h3>BNB Rug Checker (BSC)</h3><p>BEP-20 &amp; Four.meme honeypot simulation, buy/sell taxes, mint, proxy &amp; LP lock scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/robinhood-rug-checker"><h3>Robinhood Chain Rug Checker</h3><p>Mainnet (4663) &amp; Testnet (46630) direct RPC bytecode disassembly, EIP-1967 proxy &amp; holder scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="/solana-rug-checker/"><h3>Solana Rug Checker</h3><p>Mint/freeze authorities, Token-2022 traps, holders, liquidity, --batch-file &amp; --csv.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/base-rug-checker"><h3>Base Rug Checker</h3><p>Base (8453) Clanker, Virtuals, Aerodrome &amp; Uniswap honeypot and rug scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/eth-rug-checker"><h3>Ethereum Rug Checker</h3><p>Ethereum Mainnet (ERC-20) Uniswap buy/sell tax simulation, owner checks &amp; LP lock scanner.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-</div>
-<h2 id="tools">The tools</h2><div class="grid">
-<a class="card" href="/solana-bubble-map/"><h3>Solana Bubble Map</h3><p>Who holds a token, and which top holders are secretly the same person.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/solana-wallet-tracker/"><h3>Solana Wallet Tracker</h3><p>Follow any wallets and see every buy and sell they make.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/solana-rug-checker/"><h3>Solana Rug Checker</h3><p>Authorities, Token-2022 traps, holders and liquidity, scored 0-100.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/pump-fun-tracker/"><h3>pump.fun Tracker</h3><p>Every new pump.fun launch, live, the second it is created.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/solana-whale-tracker/"><h3>Solana Whale Tracker</h3><p>Large trades on any token, net whale flow, top buyers and dumpers.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/solana-memecoin-screener/"><h3>Solana Memecoin Screener</h3><p>Trending, new and boosted tokens filtered by liquidity, mcap and volume.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/solana-pnl-tracker/"><h3>Solana PnL Tracker</h3><p>Realized profit, open positions and win rate for any wallet.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/memecoin-alert-bot/"><h3>Memecoin Alert Bot</h3><p>New launches and graduations, filtered, in Telegram and Discord.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/memecoin-paper-trading/"><h3>Memecoin Paper Trading</h3><p>Trade any token with fake SOL at real Jupiter prices.</p><span class="go">Details &rarr;</span></a>
-<a class="card" href="/pump-fun-mcp/"><h3>pump.fun MCP Server</h3><p>Six read-only memecoin research tools for AI assistants.</p><span class="go">Details &rarr;</span></a>
-</div>
-<h2 id="sdks">SDKs, MCP, bots &amp; launchpad CLIs</h2><p>Zero-dependency packages powered by <a href="https://memecoinapi.com">memecoinapi.com</a> — every repo runs tests offline and welcomes pull requests.</p><div class="grid">
-<a class="card" href="https://github.com/blixtrade/memecoin-api"><h3>memecoin-api (JS SDK)</h3><p>88 memecoin &amp; crypto endpoints plus live WebSocket stream, zero deps.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-api-python"><h3>memecoin-api-python</h3><p>Python stdlib-only client for all 88 memecoin &amp; crypto endpoints.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-api"><h3>pumpfun-api</h3><p>Focused JavaScript client for pump.fun curves, snipers, bundles and live stream.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-mcp-server"><h3>memecoin-mcp-server</h3><p>MCP server for Claude, Cursor and Windsurf with full memecoin research tools.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-telegram-bot"><h3>memecoin-telegram-bot</h3><p>Group-chat bot: /price, /safety, /holders, /dev and /new for any Solana coin.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-discord-alerts"><h3>pumpfun-discord-alerts</h3><p>Discord webhook alerts for new pump.fun launches and graduations.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-sniper-alerts"><h3>pumpfun-sniper-alerts</h3><p>Get pinged when a dev with a winning graduation track record launches a new coin.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/smart-money-tracker"><h3>smart-money-tracker</h3><p>Follow smart-money wallets and stream their buys and sells live in your terminal.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-scanner"><h3>memecoin-scanner</h3><p>Watch new pump.fun launches and flag risky authorities, top-10 share and serial devs.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-safety-score"><h3>memecoin-safety-score</h3><p>One 0–99 sellability &amp; rug-risk score with the plain facts behind it.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-bundle-checker"><h3>memecoin-bundle-checker</h3><p>Detect same-block and next-block bundled pump.fun launches and total SOL.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-sniper-checker"><h3>pumpfun-sniper-checker</h3><p>See the first buyers of any pump.fun coin in order with SOL and slots after launch.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-dev-checker"><h3>pumpfun-dev-checker</h3><p>Check the dev behind any pump.fun coin: past graduations and whether they dumped.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-bonding-curve"><h3>pumpfun-bonding-curve</h3><p>Live ASCII bonding curve progress bar, SOL left to graduate and migration status.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-copycat-checker"><h3>memecoin-copycat-checker</h3><p>List every coin using the same ticker or name, oldest first, to spot copycats.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-portfolio-tracker"><h3>memecoin-portfolio-tracker</h3><p>Every pump.fun and launchpad coin a wallet holds, priced live in your terminal.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-new-tokens"><h3>pumpfun-new-tokens</h3><p>Stream every new pump.fun launch as it happens with --watch or as a Node library.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-trending"><h3>memecoin-trending</h3><p>Trending memecoins, top gainers, losers and organic (non-bot) volume over 5m&ndash;24h.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-honeypot-checker"><h3>memecoin-honeypot-checker</h3><p>Quote a 0.1 SOL buy and sell straight back to spot honeypots and round-trip cost.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-holders"><h3>memecoin-holders</h3><p>Top 20 holders of any Solana coin with top-10/20/dev share and curve/pool flags.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-price"><h3>memecoin-price</h3><p>Live USD &amp; SOL price for any Solana memecoin (or batch up to 50) with zero-key --free mode.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/memecoin-wallet-pnl"><h3>memecoin-wallet-pnl</h3><p>Realized &amp; unrealized PnL, win rate and top trades for any Solana wallet.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-graduation-tracker"><h3>pumpfun-graduation-tracker</h3><p>Track pump.fun coins closest to graduating and freshly migrated DEX pools.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-<a class="card" href="https://github.com/blixtrade/pumpfun-stream"><h3>pumpfun-stream</h3><p>Live WebSocket stream and recent HTTP feed for pump.fun launches, graduations and trades.</p><span class="go">GitHub &amp; issues &rarr;</span></a>
-</div>
-<h2>Live bubble maps</h2><p>Real holder maps made with the bubble map tool. Open one in your browser, no install.</p><div class="grid">
-<a class="card" href="/solana-bubble-map/bonk/"><h3>BONK bubble map</h3><p>Top holders, pools and linked wallets.</p><span class="go">Open the map &rarr;</span></a>
-<a class="card" href="/solana-bubble-map/wif/"><h3>dogwifhat (WIF) bubble map</h3><p>Top holders, pools and linked wallets.</p><span class="go">Open the map &rarr;</span></a>
-<a class="card" href="/solana-bubble-map/popcat/"><h3>POPCAT bubble map</h3><p>Top holders, pools and linked wallets.</p><span class="go">Open the map &rarr;</span></a>
-</div>
-<h2>Why these exist</h2><ul class="facts"><li><strong>No dependencies at all.</strong> Only what Node 22 ships with, so there is no supply chain to trust and nothing to install.</li><li><strong>Checked against the chain.</strong> Free APIs get things wrong: RugCheck can list closed accounts and stale pool shares, so holders are re-verified on-chain.</li><li><strong>Read-only.</strong> No tool asks for a private key or signs anything. The paper trader only spends fake SOL.</li></ul>
-<h2>Contribute</h2><p>Every repo has labelled issues that name the exact files and lines to change, and pull requests are reviewed the same day. <a href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse good first issues</a> or <a href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&amp;type=issues">bigger pieces</a>.</p>
-<section class="cta"><h2>All of it in one place, live</h2><p>These tools are the free, simple versions of what <a href="https://blixvip.com/tools?utm_source=blixtrade-site&utm_medium=web&utm_campaign=home">BLIX</a> does live in the browser: AI ratings on every pump.fun launch, narrative tracking, wallet and X tracking, holder ledgers and one-click trading at 0% fees. Sign in with Google, nothing to install.</p><div class="btns"><a class="btn go" href="https://blixvip.com/?utm_source=blixtrade-site&utm_medium=web&utm_campaign=home">Open BLIX</a></div></section>
+      <div id="status-box" class="status-box" role="status" aria-live="polite"></div>
+
+      <div id="result" class="result">
+        <div class="res-head">
+          <div class="res-meta">
+            <h2 id="res-title">—</h2>
+            <code id="res-addr" class="res-addr"></code>
+            <div id="res-metrics" class="metrics"></div>
+            <div class="res-actions">
+              <button type="button" class="mini-btn" id="copy-cli">Copy CLI cmd</button>
+              <button type="button" class="mini-btn" id="copy-link">Copy share link</button>
+              <a class="mini-btn" id="dex-link" target="_blank" rel="noopener noreferrer" style="display:none">DexScreener ↗</a>
+            </div>
+          </div>
+          <div id="res-gauge" aria-label="Risk score gauge"></div>
+        </div>
+        <ul id="res-findings" class="findings"></ul>
+        <div id="res-unavail" class="res-note"></div>
+      </div>
+    </div>
+
+    <div class="mcp-banner">
+      <div>
+        <strong>Use in Claude Desktop, Cursor &amp; Claude Code (Zero API Keys):</strong><br>
+        <span style="font-size:13px;color:var(--dim)">Native MCP server built into <code>multichain-rug-checker</code> (16 chains) &amp; <code>pump-fun-mcp</code>.</span>
+      </div>
+      <code>npx -y github:blixtrade/multichain-rug-checker --mcp</code>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="sec-head">
+      <h2>All 41 Open-Source Tools</h2>
+      <span id="tool-count" style="font-size:13px;color:var(--dim)">41 repositories · MIT Licensed</span>
+    </div>
+    <div class="controls">
+      <div class="tabs" role="tablist" aria-label="Tool category filter">
+        <button type="button" class="tab active" data-cat="all">All (41)</button>
+        <button type="button" class="tab" data-cat="rug">Rug Checkers (6)</button>
+        <button type="button" class="tab" data-cat="mcp">MCP &amp; AI (7)</button>
+        <button type="button" class="tab" data-cat="free">Free Solana (10)</button>
+        <button type="button" class="tab" data-cat="sdk">SDKs &amp; Bots (26)</button>
+      </div>
+      <input id="tool-search" class="search" type="search" placeholder="Search tools, chains, or features…" aria-label="Search repositories">
+    </div>
+    <div id="tool-grid" class="grid"></div>
+  </section>
+
+  <section id="bubble-maps" style="margin-top:42px">
+    <h2 style="margin:0 0 8px;font-size:24px">Live Holder Bubble Maps</h2>
+    <p style="margin:0 0 14px;color:var(--dim)">Interactive holder cluster maps built with <a href="/solana-bubble-map/">solana-bubble-map</a>. Open directly in browser, zero install.</p>
+    <div class="grid">
+      <a class="card" href="/solana-bubble-map/bonk/"><div class="card-top"><h3>BONK bubble map</h3><span class="tag free">Interactive</span></div><p>Top holders sized by supply, liquidity pools, and shared-funder wallet clusters.</p><div class="card-foot"><span>Open map →</span></div></a>
+      <a class="card" href="/solana-bubble-map/wif/"><div class="card-top"><h3>dogwifhat (WIF) bubble map</h3><span class="tag free">Interactive</span></div><p>Top holders sized by supply, liquidity pools, and shared-funder wallet clusters.</p><div class="card-foot"><span>Open map →</span></div></a>
+      <a class="card" href="/solana-bubble-map/popcat/"><div class="card-top"><h3>POPCAT bubble map</h3><span class="tag free">Interactive</span></div><p>Top holders sized by supply, liquidity pools, and shared-funder wallet clusters.</p><div class="card-foot"><span>Open map →</span></div></a>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Contribute &amp; Earn Org Roles · Or Trade Live on BLIX</h2>
+    <p>Every Blix Trade repo is zero-dependency with offline tests and clear <code>good first issue</code> specs. Ship 1 merged PR for a <strong>@blixtrade</strong> org invite &amp; profile badge; ship 2+ for Triage Lead access. Want live AI launch ratings, bundle maps, and 0% fee trading in one app?</p>
+    <div class="btn-row">
+      <a class="btn-primary" href="https://blixvip.com/?utm_source=blixtrade-site&amp;utm_medium=cta">Open BLIX (0% Fees) ↗</a>
+      <a class="btn-ghost" href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&amp;type=issues">Browse Good First Issues →</a>
+      <a class="btn-ghost" href="https://github.com/blixtrade">Explore @blixtrade on GitHub →</a>
+    </div>
+  </section>
 </main>
+
 <footer><div class="wrap">
-<p>Free, open-source Solana tools from <a href="https://github.com/blixtrade">Blix Trade</a>, MIT licensed. The full live terminal is <a href="https://blixvip.com/?utm_source=blixtrade-site&utm_medium=web&utm_campaign=footer">BLIX</a>.</p>
-<p>Research software, not financial advice. Memecoins are extremely volatile and most go to zero. Data comes from free third-party APIs that can be wrong or late.</p>
+  <p>Free, open-source multi-chain tools from <a href="https://github.com/blixtrade">Blix Trade</a>, MIT licensed. Built by the team behind <a href="https://blixvip.com/?utm_source=blixtrade-site&amp;utm_medium=footer">BLIX</a> &amp; <a href="https://memecoinapi.com">memecoinapi.com</a>.</p>
+  <p>Research software, not financial advice. Always verify contract code and liquidity before trading.</p>
 </div></footer>
+
+<script>
+const CATALOG = [{"name":"multichain-rug-checker","desc":"Universal 16-chain rug pull & honeypot scanner + zero-key MCP server (Claude/Cursor): ETH, BNB, Base, Arb, Robinhood Chain, Solana, Sui & TON. HTML/MD/CSV reports, webhooks, zero deps.","stars":1,"url":"https://github.com/blixtrade/multichain-rug-checker","gh":"https://github.com/blixtrade/multichain-rug-checker","cats":["rug","mcp"],"badge":"Zero-Key · MCP"},{"name":"solana-rug-checker","desc":"Rug pull scanner for Solana and pump.fun tokens: mint and freeze authority, holder concentration, liquidity, Token-2022 traps, with a 0-100 risk score.","stars":7,"url":"/solana-rug-checker/","gh":"https://github.com/blixtrade/solana-rug-checker","cats":["rug","free"],"badge":"Zero-Key · MCP"},{"name":"base-rug-checker","desc":"Rug pull & honeypot scanner + zero-key MCP server for Base (8453) — Clanker, Virtuals, Aerodrome & Uniswap: tax sim, Clanker LP locker, multi-RPC bytecode & HTML/MD reports.","stars":0,"url":"https://github.com/blixtrade/base-rug-checker","gh":"https://github.com/blixtrade/base-rug-checker","cats":["rug","mcp"],"badge":"Zero-Key · MCP"},{"name":"bnb-rug-checker","desc":"Rug pull & honeypot scanner + zero-key MCP server for BNB Smart Chain (BSC / BEP-20), PancakeSwap & Four.meme: tax sim, PinkLock/UNCX LP lock, multi-RPC bytecode & HTML/MD reports.","stars":0,"url":"https://github.com/blixtrade/bnb-rug-checker","gh":"https://github.com/blixtrade/bnb-rug-checker","cats":["rug","mcp"],"badge":"Zero-Key · MCP"},{"name":"eth-rug-checker","desc":"Rug pull & honeypot scanner + zero-key MCP server for Ethereum Mainnet (ERC-20) & Uniswap: tax sim, UNCX/TeamFinance LP lock, EIP-1967/UUPS proxy check & HTML/MD reports.","stars":0,"url":"https://github.com/blixtrade/eth-rug-checker","gh":"https://github.com/blixtrade/eth-rug-checker","cats":["rug","mcp"],"badge":"Zero-Key · MCP"},{"name":"robinhood-rug-checker","desc":"Rug pull & bytecode scanner + zero-key MCP server for Robinhood Chain (Mainnet 4663 & Testnet 46630): direct RPC opcode disassembly, EIP-1967/Beacon/UUPS proxy, Blockscout & HTML/MD reports.","stars":0,"url":"https://github.com/blixtrade/robinhood-rug-checker","gh":"https://github.com/blixtrade/robinhood-rug-checker","cats":["rug","mcp"],"badge":"Zero-Key · MCP"},{"name":"pump-fun-mcp","desc":"MCP server for Solana memecoin and pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades for Claude, Cursor and other AI assistants.","stars":8,"url":"/pump-fun-mcp/","gh":"https://github.com/blixtrade/pump-fun-mcp","cats":["mcp","free"],"badge":"Zero-Key"},{"name":"memecoin-mcp-server","desc":"Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio.","stars":7,"url":"https://github.com/blixtrade/memecoin-mcp-server","gh":"https://github.com/blixtrade/memecoin-mcp-server","cats":["mcp","sdk"],"badge":"Memecoin API"},{"name":"solana-bubble-map","desc":"Holder bubble map for any Solana or pump.fun token: top holders sized by supply share, with linked wallets grouped by shared funder.","stars":7,"url":"/solana-bubble-map/","gh":"https://github.com/blixtrade/solana-bubble-map","cats":["free"],"badge":"Zero-Key"},{"name":"solana-pnl-tracker","desc":"Solana wallet PnL tracker: realized profit, open positions and win rate for any wallet's memecoin trades, computed from on-chain transactions.","stars":7,"url":"/solana-pnl-tracker/","gh":"https://github.com/blixtrade/solana-pnl-tracker","cats":["free"],"badge":"Zero-Key"},{"name":"solana-wallet-tracker","desc":"Solana wallet tracker for the terminal: follow any wallets and see every memecoin buy and sell with size and USD value, with Discord alerts.","stars":7,"url":"/solana-wallet-tracker/","gh":"https://github.com/blixtrade/solana-wallet-tracker","cats":["free"],"badge":"Zero-Key"},{"name":"solana-whale-tracker","desc":"Solana whale tracker for the terminal: big buys and sells on any token, net flow, and the wallets buying or dumping the most.","stars":7,"url":"/solana-whale-tracker/","gh":"https://github.com/blixtrade/solana-whale-tracker","cats":["free"],"badge":"Zero-Key"},{"name":"memecoin-alert-bot","desc":"pump.fun alert bot for Telegram and Discord: new Solana memecoin launches and bonding-curve graduations, filtered and holder-checked.","stars":6,"url":"/memecoin-alert-bot/","gh":"https://github.com/blixtrade/memecoin-alert-bot","cats":["free"],"badge":"Zero-Key"},{"name":"pump-fun-tracker","desc":"Live pump.fun tracker for the terminal: every new Solana memecoin launch as it happens, with dev buy, market cap and filters.","stars":6,"url":"/pump-fun-tracker/","gh":"https://github.com/blixtrade/pump-fun-tracker","cats":["free"],"badge":"Zero-Key"},{"name":"memecoin-paper-trading","desc":"Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.","stars":5,"url":"/memecoin-paper-trading/","gh":"https://github.com/blixtrade/memecoin-paper-trading","cats":["free"],"badge":"Zero-Key"},{"name":"solana-memecoin-screener","desc":"Solana memecoin screener for the terminal: trending, new and boosted tokens filtered by liquidity, market cap, volume, age and buyers.","stars":4,"url":"/solana-memecoin-screener/","gh":"https://github.com/blixtrade/solana-memecoin-screener","cats":["free"],"badge":"Zero-Key"},{"name":"pumpfun-sniper-alerts","desc":"pump.fun sniper alerts: get pinged the second a dev with a winning record launches a new coin (past graduations, graduation rate, dev buy). Alerts only, you decide what to buy.","stars":8,"url":"https://github.com/blixtrade/pumpfun-sniper-alerts","gh":"https://github.com/blixtrade/pumpfun-sniper-alerts","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-api","desc":"Memecoin API SDK for JavaScript: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending, live WebSocket.","stars":7,"url":"https://github.com/blixtrade/memecoin-api","gh":"https://github.com/blixtrade/memecoin-api","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-api-python","desc":"Memecoin API for Python: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending. Standard library only.","stars":7,"url":"https://github.com/blixtrade/memecoin-api-python","gh":"https://github.com/blixtrade/memecoin-api-python","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-telegram-bot","desc":"Memecoin Telegram bot you can run in a minute: /price, /safety, /holders, /dev and /new for any Solana or pump.fun coin, right in your group chat. Zero dependencies.","stars":7,"url":"https://github.com/blixtrade/memecoin-telegram-bot","gh":"https://github.com/blixtrade/memecoin-telegram-bot","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-discord-alerts","desc":"pump.fun Discord alerts: post every new launch or graduation (bonding curve completed, now on PumpSwap) to a Discord channel through a webhook, with filters. Zero dependencies.","stars":7,"url":"https://github.com/blixtrade/pumpfun-discord-alerts","gh":"https://github.com/blixtrade/pumpfun-discord-alerts","cats":["sdk"],"badge":"Memecoin API"},{"name":"smart-money-tracker","desc":"Smart money tracker for Solana memecoins: follow any wallets and see every pump.fun and memecoin buy and sell they make, live in your terminal. Copy-trading signals without a browser.","stars":7,"url":"https://github.com/blixtrade/smart-money-tracker","gh":"https://github.com/blixtrade/smart-money-tracker","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-portfolio-tracker","desc":"Memecoin portfolio tracker for Solana: every pump.fun and launchpad coin a wallet holds, what each is worth, and the total, live in your terminal. Works for any wallet, no login.","stars":6,"url":"https://github.com/blixtrade/memecoin-portfolio-tracker","gh":"https://github.com/blixtrade/memecoin-portfolio-tracker","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-api","desc":"pump.fun API client for JavaScript: new launches, bonding curve progress, graduations, dev history, first buyers, bundles, holders and a live WebSocket stream, in one zero-dependency package.","stars":6,"url":"https://github.com/blixtrade/pumpfun-api","gh":"https://github.com/blixtrade/pumpfun-api","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-scanner","desc":"Memecoin scanner for Solana: watches every new pump.fun launch and flags the risky ones (mint or freeze authority on, top holders own too much, serial dev with no graduations) in your terminal.","stars":4,"url":"https://github.com/blixtrade/memecoin-scanner","gh":"https://github.com/blixtrade/memecoin-scanner","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-bundle-checker","desc":"Detect bundled pump.fun launches: wallets that bought in the same block as the creator, the next blocks, and how much SOL they put in. CLI and Node library.","stars":1,"url":"https://github.com/blixtrade/memecoin-bundle-checker","gh":"https://github.com/blixtrade/memecoin-bundle-checker","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-trending","desc":"Trending memecoins, top gainers, losers, top volume and organic (real, not bot) volume on Solana and other chains, over 5m, 1h, 6h or 24h. CLI and Node library.","stars":1,"url":"https://github.com/blixtrade/memecoin-trending","gh":"https://github.com/blixtrade/memecoin-trending","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-copycat-checker","desc":"Find the original memecoin: list every coin using the same ticker or name, oldest first, with market cap and liquidity, so you buy the real one and not a copycat. Solana and pump.fun.","stars":0,"url":"https://github.com/blixtrade/memecoin-copycat-checker","gh":"https://github.com/blixtrade/memecoin-copycat-checker","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-holders","desc":"Top 20 holders of any Solana memecoin with their share of supply, the top 10 / top 20 / dev share, and the curve and pool wallets flagged. CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/memecoin-holders","gh":"https://github.com/blixtrade/memecoin-holders","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-honeypot-checker","desc":"Honeypot check for Solana memecoins: quotes a 0.1 SOL buy and selling it straight back, so you know if you can sell and what the round trip costs.","stars":0,"url":"https://github.com/blixtrade/memecoin-honeypot-checker","gh":"https://github.com/blixtrade/memecoin-honeypot-checker","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-launchpad-tracker","desc":"New coins from every Solana launchpad in one feed: pump.fun, LetsBonk, Bags, Believe, Moonshot, Meteora, Jup Studio and more, or just one. CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/memecoin-launchpad-tracker","gh":"https://github.com/blixtrade/memecoin-launchpad-tracker","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-price","desc":"Live price of any Solana memecoin in USD and SOL with 24h change and liquidity, or up to 50 coins in one call. Simple CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/memecoin-price","gh":"https://github.com/blixtrade/memecoin-price","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-safety-score","desc":"One 0-99 score for whether you could sell a Solana memecoin after buying it, with the plain facts behind it: authorities, holders, bundles, dev record.","stars":0,"url":"https://github.com/blixtrade/memecoin-safety-score","gh":"https://github.com/blixtrade/memecoin-safety-score","cats":["sdk"],"badge":"Memecoin API"},{"name":"memecoin-wallet-pnl","desc":"Profit and loss for any Solana wallet on any memecoin: SOL spent and got back, realized PnL, open position, from the wallet's own trades on chain.","stars":0,"url":"https://github.com/blixtrade/memecoin-wallet-pnl","gh":"https://github.com/blixtrade/memecoin-wallet-pnl","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-bonding-curve","desc":"Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/pumpfun-bonding-curve","gh":"https://github.com/blixtrade/pumpfun-bonding-curve","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-creator-fees","desc":"Check how much SOL in pump.fun creator fees (creator rewards) a wallet has not claimed yet, on the bonding curve and PumpSwap, read on chain.","stars":0,"url":"https://github.com/blixtrade/pumpfun-creator-fees","gh":"https://github.com/blixtrade/pumpfun-creator-fees","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-dev-checker","desc":"Check the dev behind any pump.fun coin: how many coins they launched and graduated before, and whether they sold. Did the dev dump? CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/pumpfun-dev-checker","gh":"https://github.com/blixtrade/pumpfun-dev-checker","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-graduation-tracker","desc":"Track pump.fun coins about to graduate (80%+ through the bonding curve) and the ones that just migrated to PumpSwap. CLI and Node library.","stars":0,"url":"https://github.com/blixtrade/pumpfun-graduation-tracker","gh":"https://github.com/blixtrade/pumpfun-graduation-tracker","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-new-tokens","desc":"Get every new pump.fun token as it launches: name, ticker, market cap, curve progress and creator, as a CLI with --watch or a Node library.","stars":0,"url":"https://github.com/blixtrade/pumpfun-new-tokens","gh":"https://github.com/blixtrade/pumpfun-new-tokens","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-sniper-checker","desc":"See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders.","stars":0,"url":"https://github.com/blixtrade/pumpfun-sniper-checker","gh":"https://github.com/blixtrade/pumpfun-sniper-checker","cats":["sdk"],"badge":"Memecoin API"},{"name":"pumpfun-stream","desc":"Stream pump.fun launches, graduations and a coin's trades live over one WebSocket, the moment they land on chain. CLI and Node library, with an HTTP fallback.","stars":0,"url":"https://github.com/blixtrade/pumpfun-stream","gh":"https://github.com/blixtrade/pumpfun-stream","cats":["sdk"],"badge":"Memecoin API"}];
+const EVM_CHAINS = {
+  ethereum: { id: 1, name: "Ethereum", dex: "ethereum", hp: true },
+  bsc: { id: 56, name: "BNB Smart Chain", dex: "bsc", hp: true },
+  base: { id: 8453, name: "Base", dex: "base", hp: true },
+  arbitrum: { id: 42161, name: "Arbitrum", dex: "arbitrum", hp: false },
+  optimism: { id: 10, name: "Optimism", dex: "optimism", hp: false },
+  polygon: { id: 137, name: "Polygon", dex: "polygon", hp: false },
+  avalanche: { id: 43114, name: "Avalanche", dex: "avalanche", hp: false },
+};
+const DEAD = new Set(["0x0000000000000000000000000000000000000000","0x000000000000000000000000000000000000dead","0x0000000000000000000000000000000000000001"]);
+
+function esc(s){return String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function fmtUsd(n){n=Number(n);if(!Number.isFinite(n))return"-";const a=Math.abs(n);if(a>=1e9)return"$"+(n/1e9).toFixed(2)+"B";if(a>=1e6)return"$"+(n/1e6).toFixed(2)+"M";if(a>=1e3)return"$"+(n/1e3).toFixed(1)+"K";return"$"+n.toFixed(2);}
+function fmtPrice(n){n=Number(n);if(!Number.isFinite(n))return"-";if(n>=1)return"$"+n.toFixed(2);if(n===0)return"$0";return"$"+n.toPrecision(4).replace(/(\.\d*?)0+(e|$)/,"$1$2");}
+async function getJson(url){const r=await fetch(url,{headers:{accept:"application/json"}});if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}
+
+function detectFmt(addr){
+  const s=addr.trim();
+  if(/^0x[0-9a-fA-F]+::[A-Za-z_][A-Za-z0-9_]*::[A-Za-z_][A-Za-z0-9_]*$/.test(s)) return "sui";
+  if(/^0x[0-9a-fA-F]{40}$/.test(s)) return "evm";
+  if(/^(EQ|UQ|kQ|0Q)[A-Za-z0-9_-]{46}$/.test(s)||/^-?[0-9]+:[0-9a-fA-F]{64}$/.test(s)) return "ton";
+  if(/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(s)) return "solana";
+  return null;
+}
+
+async function scanToken(rawAddr, chainHint){
+  const addr = rawAddr.trim();
+  const fmt = detectFmt(addr);
+  if (!fmt) throw new Error("Unrecognized address format. Paste an EVM 0x…, Solana base58, Sui 0x…::mod::Type, or TON EQ… address.");
+
+  let chain = chainHint === "auto" ? null : chainHint;
+  if (!chain) {
+    if (fmt === "solana" || fmt === "sui" || fmt === "ton") chain = fmt;
+    else {
+      const ds = await getJson("https://api.dexscreener.com/latest/dex/tokens/" + encodeURIComponent(addr)).catch(()=>null);
+      const top = (ds?.pairs || []).sort((a,b)=>(Number(b.liquidity?.usd)||0)-(Number(a.liquidity?.usd)||0))[0];
+      if (top?.chainId && (EVM_CHAINS[top.chainId] || top.chainId === "robinhood")) chain = top.chainId;
+      else throw new Error("Could not auto-detect EVM chain from DexScreener. Pick Ethereum, BNB, Base, Arbitrum, or Robinhood Chain in the dropdown.");
+    }
+  }
+
+  const findings = [];
+  const add = (level, points, title, detail) => findings.push({ level, points, title, detail });
+  const unavail = [];
+  let name = "Unknown token", symbol = "?", chainName = chain, holders = null, buyTax = null, sellTax = null, pair = null;
+
+  if (chain === "solana") {
+    chainName = "Solana";
+    const [rcR, dsR] = await Promise.allSettled([
+      getJson("https://api.rugcheck.xyz/v1/tokens/" + encodeURIComponent(addr) + "/report"),
+      getJson("https://api.dexscreener.com/tokens/v1/solana/" + encodeURIComponent(addr)),
+    ]);
+    const r = rcR.status === "fulfilled" ? rcR.value : null;
+    if (!r) unavail.push("RugCheck");
+    const pairs = dsR.status === "fulfilled" && Array.isArray(dsR.value) ? dsR.value : [];
+    if (dsR.status !== "fulfilled") unavail.push("DexScreener");
+    pair = pairs.sort((a,b)=>(Number(b.liquidity?.usd)||0)-(Number(a.liquidity?.usd)||0))[0] || null;
+    name = r?.tokenMeta?.name || pair?.baseToken?.name || name;
+    symbol = r?.tokenMeta?.symbol || pair?.baseToken?.symbol || symbol;
+    if (r?.rugged) add("danger", 100, "Marked as rugged", "RugCheck flags this token as rugged.");
+    if (r?.token?.mintAuthority) add("danger", 35, "Mint authority active", "Deployer can mint unlimited tokens.");
+    else if (r?.token) add("ok", 0, "Mint authority revoked", "Supply cannot be inflated.");
+    if (r?.token?.freezeAuthority) add("danger", 35, "Freeze authority active", "Accounts can be frozen from selling.");
+    else if (r?.token) add("ok", 0, "Freeze authority revoked", "Wallets cannot be frozen.");
+    if (r?.tokenMeta?.mutable === true) add("warn", 8, "Metadata is mutable", "Token name, symbol, or image can be altered.");
+    if (r?.transferFee?.pct > 0) add(r.transferFee.pct >= 5 ? "danger" : "warn", r.transferFee.pct >= 5 ? 30 : 12, "Token-2022 transfer fee (" + Number(r.transferFee.pct).toFixed(1) + "%)", "Token takes a fee on every transfer.");
+    if (Number(r?.graphInsidersDetected) > 0) add("warn", 10, "Insider network (" + r.graphInsidersDetected + " wallets)", "RugCheck linked launch wallets.");
+  } else if (chain === "sui") {
+    chainName = "Sui";
+    const [gpR, dsR] = await Promise.allSettled([
+      getJson("https://api.gopluslabs.io/api/v1/sui/token_security?contract_addresses=" + encodeURIComponent(addr)),
+      getJson("https://api.dexscreener.com/latest/dex/tokens/" + encodeURIComponent(addr)),
+    ]);
+    const s = gpR.status === "fulfilled" && gpR.value?.result ? Object.values(gpR.value.result)[0] : null;
+    if (!s) unavail.push("GoPlus Sui");
+    pair = (dsR.status === "fulfilled" ? dsR.value?.pairs || [] : []).sort((a,b)=>(Number(b.liquidity?.usd)||0)-(Number(a.liquidity?.usd)||0))[0] || null;
+    name = s?.metadata?.name || pair?.baseToken?.name || name;
+    symbol = s?.metadata?.symbol || pair?.baseToken?.symbol || symbol;
+    if (s) {
+      if (s.mintable?.value === "1") add("danger", 30, "Mintable (TreasuryCap active)", "Supply can be minted."); else add("ok", 0, "Not mintable", "Supply appears fixed.");
+      if (s.blacklist?.value === "1") add("warn", 15, "Blacklist / DenyList present", "Wallets can be blocked.");
+      if (s.contract_upgradeable?.value === "1") add("warn", 20, "Upgradeable Sui package", "UpgradeCap active."); else add("ok", 0, "Immutable package", "Not flagged upgradeable.");
+    }
+  } else if (chain === "ton") {
+    chainName = "TON";
+    const [tR, dsR] = await Promise.allSettled([
+      getJson("https://tonapi.io/v2/jettons/" + encodeURIComponent(addr)),
+      getJson("https://api.dexscreener.com/latest/dex/tokens/" + encodeURIComponent(addr)),
+    ]);
+    const j = tR.status === "fulfilled" ? tR.value : null;
+    if (!j) unavail.push("TonAPI");
+    pair = (dsR.status === "fulfilled" ? dsR.value?.pairs || [] : []).sort((a,b)=>(Number(b.liquidity?.usd)||0)-(Number(a.liquidity?.usd)||0))[0] || null;
+    name = j?.metadata?.name || pair?.baseToken?.name || name;
+    symbol = j?.metadata?.symbol || pair?.baseToken?.symbol || symbol;
+    holders = j?.holders_count ?? null;
+    if (j) {
+      if (j.verification === "blacklist") add("danger", 100, "Blacklisted on TonAPI", "Flagged as scam.");
+      if (j.mintable) add("danger", 30, "Jetton is mintable", "Admin can mint additional supply."); else add("ok", 0, "Not mintable", "Fixed supply.");
+      if (j.admin?.address) add("warn", 15, "Active Jetton admin", "Admin can alter metadata or mint."); else add("ok", 0, "Admin renounced", "No active Jetton admin.");
+    }
+  } else if (chain === "robinhood") {
+    chainName = "Robinhood Chain";
+    const lower = addr.toLowerCase();
+    const [tokR, scR, dsR] = await Promise.allSettled([
+      getJson("https://robinhoodchain.blockscout.com/api/v2/tokens/" + lower),
+      getJson("https://robinhoodchain.blockscout.com/api/v2/smart-contracts/" + lower),
+      getJson("https://api.dexscreener.com/latest/dex/tokens/" + lower),
+    ]);
+    const tok = tokR.status === "fulfilled" ? tokR.value : null;
+    const sc = scR.status === "fulfilled" ? scR.value : null;
+    if (!tok && !sc) unavail.push("Blockscout");
+    pair = (dsR.status === "fulfilled" ? dsR.value?.pairs || [] : []).filter(p=>/robinhood/i.test(p.chainId||""))[0] || null;
+    name = tok?.name || pair?.baseToken?.name || name;
+    symbol = tok?.symbol || pair?.baseToken?.symbol || symbol;
+    holders = tok?.holders_count ?? null;
+    if (sc?.is_verified === true) add("ok", 0, "Verified source code", "Verified on Blockscout.");
+    else if (sc?.is_verified === false) add("danger", 25, "Contract source unverified", "Use CLI for full RPC bytecode disassembly.");
+    if (sc?.proxy_type) add("danger", 25, "Upgradeable proxy (" + sc.proxy_type + ")", "Logic can be swapped.");
+  } else {
+    const spec = EVM_CHAINS[chain];
+    chainName = spec.name;
+    const lower = addr.toLowerCase();
+    const [gpR, hpR, dsR] = await Promise.allSettled([
+      getJson("https://api.gopluslabs.io/api/v1/token_security/" + spec.id + "?contract_addresses=" + lower),
+      spec.hp ? getJson("https://api.honeypot.is/v2/IsHoneypot?address=" + lower + "&chainID=" + spec.id) : Promise.resolve(null),
+      getJson("https://api.dexscreener.com/latest/dex/tokens/" + lower),
+    ]);
+    const gp = gpR.status === "fulfilled" && gpR.value?.result ? Object.values(gpR.value.result)[0] : null;
+    if (gpR.status !== "fulfilled") unavail.push("GoPlus");
+    const hp = hpR.status === "fulfilled" ? hpR.value : null;
+    if (spec.hp && hpR.status !== "fulfilled") unavail.push("Honeypot.is");
+    const allPairs = dsR.status === "fulfilled" ? dsR.value?.pairs || [] : [];
+    if (dsR.status !== "fulfilled") unavail.push("DexScreener");
+    pair = allPairs.filter(p=>(p.chainId||"").toLowerCase()===spec.dex).sort((a,b)=>(Number(b.liquidity?.usd)||0)-(Number(a.liquidity?.usd)||0))[0] || null;
+    name = gp?.token_name || hp?.token?.name || pair?.baseToken?.name || name;
+    symbol = gp?.token_symbol || hp?.token?.symbol || pair?.baseToken?.symbol || symbol;
+    holders = gp?.holder_count ?? hp?.token?.totalHolders ?? null;
+
+    if (hp?.honeypotResult?.isHoneypot || gp?.is_honeypot === "1") add("danger", 100, "Honeypot detected", hp?.honeypotResult?.honeypotReason || "Contract blocks selling.");
+    else if (hp?.simulationSuccess === false) add("danger", 45, "Trade simulation failed", "Could not simulate round-trip sell.");
+    else if (hp?.simulationSuccess || gp) add("ok", 0, "Not flagged as a honeypot", "Round-trip sell & static honeypot checks passed.");
+
+    buyTax = hp?.simulationResult?.buyTax != null ? Number(hp.simulationResult.buyTax) : (gp?.buy_tax != null && gp.buy_tax !== "" ? Number(gp.buy_tax) * 100 : null);
+    sellTax = hp?.simulationResult?.sellTax != null ? Number(hp.simulationResult.sellTax) : (gp?.sell_tax != null && gp.sell_tax !== "" ? Number(gp.sell_tax) * 100 : null);
+    if (sellTax != null && Number.isFinite(sellTax)) {
+      if (sellTax >= 25) add("danger", 45, "Extreme sell tax (" + sellTax.toFixed(1) + "%)", "Heavy exit tax.");
+      else if (sellTax >= 10) add("danger", 25, "High sell tax (" + sellTax.toFixed(1) + "%)", "Elevated exit tax.");
+      else if (sellTax > 3) add("warn", 10, "Moderate sell tax (" + sellTax.toFixed(1) + "%)", "Non-trivial exit fee.");
+      else add("ok", 0, "Low sell tax (" + sellTax.toFixed(1) + "%)", "Normal exit fee.");
+    }
+    if (gp?.is_open_source === "0") add("danger", 30, "Contract source unverified", "Unverified bytecode hides backdoors.");
+    else if (gp?.is_open_source === "1") add("ok", 0, "Verified open-source contract", "Source code verified on explorer.");
+    if (gp?.is_proxy === "1") add("danger", 25, "Upgradeable proxy contract", "Implementation logic can be swapped.");
+    if (gp?.is_mintable === "1") add("danger", 30, "Mint function active", "Supply can be inflated.");
+    else if (gp?.is_mintable === "0") add("ok", 0, "Not mintable", "No mint capability detected.");
+    if (gp?.owner_change_balance === "1") add("danger", 40, "Owner can alter balances", "Admin can drain holder balances.");
+    if (gp?.can_take_back_ownership === "1") add("danger", 30, "Can reclaim ownership", "Backdoor restores owner rights.");
+    if (gp?.hidden_owner === "1") add("danger", 25, "Hidden owner detected", "Privileged control outside owner().");
+    if (gp?.slippage_modifiable === "1") add("danger", 25, "Modifiable taxes", "Owner can raise taxes post-launch.");
+    if (gp?.selfdestruct === "1") add("danger", 35, "SELFDESTRUCT present", "Contract can be destroyed.");
+
+    const owner = (gp?.owner_address || "").toLowerCase();
+    const renounced = owner && DEAD.has(owner) && gp?.can_take_back_ownership !== "1" && gp?.hidden_owner !== "1";
+    if (gp?.is_blacklisted === "1") add(renounced ? "ok" : "warn", renounced ? 0 : 15, renounced ? "Blacklist unreachable (renounced)" : "Blacklist function present", renounced ? "Owner burned." : "Owner can block wallets.");
+    if (gp?.transfer_pausable === "1") add(renounced ? "ok" : "warn", renounced ? 0 : 15, renounced ? "Pause unreachable (renounced)" : "Pausable transfers", renounced ? "Owner burned." : "Owner can freeze trading.");
+    if (owner) add(DEAD.has(owner) ? "ok" : "warn", DEAD.has(owner) ? 0 : 8, DEAD.has(owner) ? "Ownership renounced" : "Active contract owner", DEAD.has(owner) ? "Owner is burn address." : "Owner " + owner.slice(0,10) + "… active.");
+  }
+
+  if (pair) {
+    const liq = Number(pair.liquidity?.usd) || 0;
+    const fdv = Number(pair.fdv ?? pair.marketCap) || 0;
+    if (liq < 5000) add("danger", 20, "Liquidity is only " + fmtUsd(liq), "Severe slippage and rug risk.");
+    else if (liq < 25000) add("warn", 10, "Liquidity is " + fmtUsd(liq), "Thin liquidity.");
+    else add("ok", 0, "Liquidity is " + fmtUsd(liq), "Deepest pool on " + (pair.dexId || chainName) + ".");
+    if (liq > 0 && liq < 100000 && fdv / liq >= 50) add("warn", 10, "Thin float (" + Math.round(fdv/liq) + "× FDV/liq)", "Market cap far exceeds pool depth.");
+    const buys = Number(pair.txns?.h24?.buys) || 0, sells = Number(pair.txns?.h24?.sells) || 0;
+    if (buys >= 40 && sells === 0) add("danger", 40, "Nobody sold in 24h", buys + " buys, 0 sells — honeypot pattern.");
+  } else {
+    add("warn", 10, "No indexed DEX pool", "DexScreener lists no liquid pool.");
+  }
+
+  const score = Math.min(100, findings.reduce((s, f) => s + f.points, 0));
+  const verdict = score >= 60 ? "HIGH RISK" : score >= 25 ? "CAUTION" : "LOW RISK";
+  const order = { danger: 0, warn: 1, ok: 2 };
+  findings.sort((a,b) => order[a.level] - order[b.level] || b.points - a.points);
+
+  return { chain, chainName, address: addr, name, symbol, score, verdict, holders, buyTax, sellTax, pair, findings, unavail };
+}
+
+function renderResult(r){
+  const col = r.score >= 60 ? "#f87171" : r.score >= 25 ? "#fbbf24" : "#14f195";
+  const circ = 2 * Math.PI * 42;
+  const off = (circ * (1 - r.score / 100)).toFixed(1);
+  document.getElementById("res-title").innerHTML = esc(r.name) + ' <span class="sym">(' + esc(r.symbol) + ')</span>';
+  document.getElementById("res-addr").textContent = r.address;
+  const pills = ['<span class="pill chain">' + esc(r.chainName) + '</span>'];
+  if (r.pair?.priceUsd != null) pills.push('<span class="pill">Price ' + esc(fmtPrice(r.pair.priceUsd)) + '</span>');
+  if (r.pair?.marketCap || r.pair?.fdv) pills.push('<span class="pill">MCap ' + esc(fmtUsd(r.pair.marketCap ?? r.pair.fdv)) + '</span>');
+  if (r.pair?.liquidity?.usd != null) pills.push('<span class="pill">Liq ' + esc(fmtUsd(r.pair.liquidity.usd)) + '</span>');
+  if (r.holders != null) pills.push('<span class="pill">' + esc(Number(r.holders).toLocaleString()) + ' holders</span>');
+  if (r.buyTax != null || r.sellTax != null) pills.push('<span class="pill">Tax ' + esc(r.buyTax != null ? r.buyTax.toFixed(1) : "?") + '% / ' + esc(r.sellTax != null ? r.sellTax.toFixed(1) : "?") + '%</span>');
+  document.getElementById("res-metrics").innerHTML = pills.join("");
+  document.getElementById("res-gauge").innerHTML =
+    '<svg viewBox="0 0 104 104" width="104" height="104"><circle cx="52" cy="52" r="42" fill="none" stroke="#1e2436" stroke-width="9"/>' +
+    '<circle cx="52" cy="52" r="42" fill="none" stroke="' + col + '" stroke-width="9" stroke-linecap="round" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + off + '" transform="rotate(-90 52 52)"/>' +
+    '<text x="52" y="50" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="24" font-weight="700">' + r.score + '</text>' +
+    '<text x="52" y="70" text-anchor="middle" fill="' + col + '" font-size="9" font-weight="700" letter-spacing=".5">' + esc(r.verdict) + '</text></svg>';
+
+  document.getElementById("res-findings").innerHTML = r.findings.map(f =>
+    '<li class="finding ' + f.level + '"><span class="ico">' + (f.level==="danger"?"✖":f.level==="warn"?"▲":"✔") + '</span>' +
+    '<div class="fbody"><div class="ftitle">' + esc(f.title) + (f.points > 0 ? '<span class="pts">+' + f.points + '</span>' : '') + '</div>' +
+    '<div class="fdetail">' + esc(f.detail) + '</div></div></li>'
+  ).join("");
+  document.getElementById("res-unavail").textContent = r.unavail.length ? "Not checked: " + r.unavail.join(", ") + " unavailable." : "";
+
+  const dexA = document.getElementById("dex-link");
+  if (r.pair?.url && /^https?:\/\//i.test(r.pair.url)) { dexA.href = r.pair.url; dexA.style.display = "inline-flex"; }
+  else dexA.style.display = "none";
+
+  const cliCmd = "npx -y github:blixtrade/multichain-rug-checker " + r.address + " --chain " + r.chain;
+  document.getElementById("copy-cli").onclick = (e) => { navigator.clipboard?.writeText(cliCmd); e.target.textContent = "Copied CLI!"; setTimeout(()=>e.target.textContent="Copy CLI cmd",1500); };
+  const shareUrl = location.origin + location.pathname + "?token=" + encodeURIComponent(r.address) + "&chain=" + encodeURIComponent(r.chain);
+  document.getElementById("copy-link").onclick = (e) => { navigator.clipboard?.writeText(shareUrl); e.target.textContent = "Copied link!"; setTimeout(()=>e.target.textContent="Copy share link",1500); };
+  document.getElementById("result").classList.add("show");
+}
+
+const form = document.getElementById("scan-form");
+const addrInput = document.getElementById("addr-input");
+const chainSel = document.getElementById("chain-select");
+const scanBtn = document.getElementById("scan-btn");
+const statusBox = document.getElementById("status-box");
+
+async function runScan(addr, chain){
+  if (!addr.trim()) {
+    statusBox.className = "status-box show err";
+    statusBox.textContent = "Paste a token contract address or click one of the live examples above.";
+    return;
+  }
+  scanBtn.disabled = true;
+  statusBox.className = "status-box show";
+  statusBox.innerHTML = '<span class="spinner"></span><span>Scanning on-chain security, honeypot simulation &amp; liquidity…</span>';
+  try {
+    const res = await scanToken(addr, chain);
+    statusBox.className = "status-box";
+    renderResult(res);
+  } catch (err) {
+    document.getElementById("result").classList.remove("show");
+    statusBox.className = "status-box show err";
+    statusBox.textContent = err?.message || "Scan failed. Check the address and selected chain.";
+  } finally {
+    scanBtn.disabled = false;
+  }
+}
+
+form.addEventListener("submit", (e) => { e.preventDefault(); runScan(addrInput.value, chainSel.value); });
+document.querySelectorAll(".chip").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    addrInput.value = btn.dataset.addr;
+    chainSel.value = btn.dataset.chain;
+    runScan(btn.dataset.addr, btn.dataset.chain);
+  });
+});
+
+const qp = new URLSearchParams(location.search);
+if (qp.get("token")) {
+  addrInput.value = qp.get("token");
+  if (qp.get("chain")) chainSel.value = qp.get("chain");
+  runScan(addrInput.value, chainSel.value);
+}
+
+let activeCat = "all";
+const grid = document.getElementById("tool-grid");
+const searchEl = document.getElementById("tool-search");
+const countEl = document.getElementById("tool-count");
+
+function renderCatalog(){
+  const q = searchEl.value.trim().toLowerCase();
+  const filtered = CATALOG.filter((t) => {
+    if (activeCat !== "all" && !t.cats.includes(activeCat)) return false;
+    if (q && !(t.name.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q) || t.badge.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  countEl.textContent = filtered.length + " of " + CATALOG.length + " repositories · MIT Licensed";
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="empty-msg">No tools matched "' + esc(searchEl.value) + '". Try clearing your filter.</div>';
+    return;
+  }
+  grid.innerHTML = filtered.map((t) => {
+    const freeCls = t.badge.startsWith("Zero-Key") ? "tag free" : "tag";
+    const stars = t.stars > 0 ? "★ " + t.stars : "New";
+    return '<a class="card" href="' + esc(t.url) + '"><div><div class="card-top"><h3>' + esc(t.name) + '</h3><span class="' + freeCls + '">' + esc(t.badge) + '</span></div>' +
+      '<p>' + esc(t.desc) + '</p></div><div class="card-foot"><span>' + (t.url.startsWith("/") ? "Docs &amp; demo →" : "GitHub &amp; issues →") + '</span><span style="color:var(--dim);font-weight:500">' + stars + '</span></div></a>';
+  }).join("");
+}
+
+document.querySelectorAll(".tab").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+    activeCat = tab.dataset.cat;
+    renderCatalog();
+  });
+});
+searchEl.addEventListener("input", renderCatalog);
+renderCatalog();
+</script>
 </body>
 </html>
